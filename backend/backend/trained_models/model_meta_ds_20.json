@@ -1,0 +1,26 @@
+{
+  "dataset_id": 20,
+  "best_model": "XGBoost",
+  "models": {
+    "Random Forest": {
+      "model_name": "Random Forest",
+      "mae": 1.5186,
+      "rmse": 1.9025,
+      "r2_score": 0.1673,
+      "validation_method": "Chronological period split (67 train periods / 17 test periods)",
+      "model_path": "C:\\Users\\punee\\Downloads\\cybercrime-forecast-ai\\backend\\backend\\trained_models\\random_forest_ds_20.joblib",
+      "train_rows": 19296,
+      "test_rows": 4896
+    },
+    "XGBoost": {
+      "model_name": "XGBoost",
+      "mae": 1.5136,
+      "rmse": 1.8927,
+      "r2_score": 0.1758,
+      "validation_method": "Chronological period split (67 train periods / 17 test periods)",
+      "model_path": "C:\\Users\\punee\\Downloads\\cybercrime-forecast-ai\\backend\\backend\\trained_models\\xgboost_ds_20.joblib",
+      "train_rows": 19296,
+      "test_rows": 4896
+    }
+  }
+}

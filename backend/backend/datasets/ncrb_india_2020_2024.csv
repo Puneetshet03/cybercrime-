@@ -1,0 +1,181 @@
+State_UT,Region_Type,Year,Registered_Cases
+Andhra Pradesh,State,2020,1899
+Andhra Pradesh,State,2021,1875
+Andhra Pradesh,State,2022,2341
+Andhra Pradesh,State,2023,2341
+Andhra Pradesh,State,2024,2528
+Arunachal Pradesh,State,2020,30
+Arunachal Pradesh,State,2021,47
+Arunachal Pradesh,State,2022,14
+Arunachal Pradesh,State,2023,24
+Arunachal Pradesh,State,2024,78
+Assam,State,2020,3530
+Assam,State,2021,4846
+Assam,State,2022,1733
+Assam,State,2023,909
+Assam,State,2024,408
+Bihar,State,2020,1512
+Bihar,State,2021,1413
+Bihar,State,2022,1621
+Bihar,State,2023,4450
+Bihar,State,2024,6380
+Chhattisgarh,State,2020,297
+Chhattisgarh,State,2021,352
+Chhattisgarh,State,2022,439
+Chhattisgarh,State,2023,473
+Chhattisgarh,State,2024,660
+Goa,State,2020,40
+Goa,State,2021,36
+Goa,State,2022,90
+Goa,State,2023,86
+Goa,State,2024,77
+Gujarat,State,2020,1283
+Gujarat,State,2021,1536
+Gujarat,State,2022,1417
+Gujarat,State,2023,1995
+Gujarat,State,2024,1592
+Haryana,State,2020,656
+Haryana,State,2021,622
+Haryana,State,2022,681
+Haryana,State,2023,751
+Haryana,State,2024,1815
+Himachal Pradesh,State,2020,98
+Himachal Pradesh,State,2021,70
+Himachal Pradesh,State,2022,77
+Himachal Pradesh,State,2023,127
+Himachal Pradesh,State,2024,148
+Jharkhand,State,2020,1204
+Jharkhand,State,2021,953
+Jharkhand,State,2022,967
+Jharkhand,State,2023,1079
+Jharkhand,State,2024,1423
+Karnataka,State,2020,10741
+Karnataka,State,2021,8136
+Karnataka,State,2022,12556
+Karnataka,State,2023,21889
+Karnataka,State,2024,21993
+Kerala,State,2020,426
+Kerala,State,2021,626
+Kerala,State,2022,773
+Kerala,State,2023,3295
+Kerala,State,2024,2962
+Madhya Pradesh,State,2020,699
+Madhya Pradesh,State,2021,589
+Madhya Pradesh,State,2022,826
+Madhya Pradesh,State,2023,685
+Madhya Pradesh,State,2024,1081
+Maharashtra,State,2020,5496
+Maharashtra,State,2021,5562
+Maharashtra,State,2022,8249
+Maharashtra,State,2023,8103
+Maharashtra,State,2024,9922
+Manipur,State,2020,79
+Manipur,State,2021,67
+Manipur,State,2022,18
+Manipur,State,2023,3
+Manipur,State,2024,5
+Meghalaya,State,2020,142
+Meghalaya,State,2021,107
+Meghalaya,State,2022,75
+Meghalaya,State,2023,64
+Meghalaya,State,2024,97
+Mizoram,State,2020,13
+Mizoram,State,2021,30
+Mizoram,State,2022,1
+Mizoram,State,2023,31
+Mizoram,State,2024,50
+Nagaland,State,2020,8
+Nagaland,State,2021,8
+Nagaland,State,2022,4
+Nagaland,State,2023,2
+Nagaland,State,2024,14
+Odisha,State,2020,1931
+Odisha,State,2021,2037
+Odisha,State,2022,1983
+Odisha,State,2023,2348
+Odisha,State,2024,2501
+Punjab,State,2020,378
+Punjab,State,2021,551
+Punjab,State,2022,697
+Punjab,State,2023,511
+Punjab,State,2024,888
+Rajasthan,State,2020,1354
+Rajasthan,State,2021,1504
+Rajasthan,State,2022,1833
+Rajasthan,State,2023,2435
+Rajasthan,State,2024,1527
+Sikkim,State,2020,0
+Sikkim,State,2021,0
+Sikkim,State,2022,26
+Sikkim,State,2023,12
+Sikkim,State,2024,15
+Tamil Nadu,State,2020,782
+Tamil Nadu,State,2021,1076
+Tamil Nadu,State,2022,2082
+Tamil Nadu,State,2023,4121
+Tamil Nadu,State,2024,5793
+Telangana,State,2020,5024
+Telangana,State,2021,10303
+Telangana,State,2022,15297
+Telangana,State,2023,18236
+Telangana,State,2024,27230
+Tripura,State,2020,34
+Tripura,State,2021,24
+Tripura,State,2022,30
+Tripura,State,2023,36
+Tripura,State,2024,33
+Uttar Pradesh,State,2020,11097
+Uttar Pradesh,State,2021,8829
+Uttar Pradesh,State,2022,10117
+Uttar Pradesh,State,2023,10794
+Uttar Pradesh,State,2024,11073
+Uttarakhand,State,2020,243
+Uttarakhand,State,2021,718
+Uttarakhand,State,2022,559
+Uttarakhand,State,2023,494
+Uttarakhand,State,2024,543
+West Bengal,State,2020,712
+West Bengal,State,2021,513
+West Bengal,State,2022,401
+West Bengal,State,2023,309
+West Bengal,State,2024,282
+Andaman and Nicobar Islands,UT,2020,5
+Andaman and Nicobar Islands,UT,2021,8
+Andaman and Nicobar Islands,UT,2022,28
+Andaman and Nicobar Islands,UT,2023,47
+Andaman and Nicobar Islands,UT,2024,28
+Chandigarh,UT,2020,17
+Chandigarh,UT,2021,15
+Chandigarh,UT,2022,27
+Chandigarh,UT,2023,23
+Chandigarh,UT,2024,116
+Dadra and Nagar Haveli and Daman and Diu,UT,2020,3
+Dadra and Nagar Haveli and Daman and Diu,UT,2021,5
+Dadra and Nagar Haveli and Daman and Diu,UT,2022,5
+Dadra and Nagar Haveli and Daman and Diu,UT,2023,6
+Dadra and Nagar Haveli and Daman and Diu,UT,2024,5
+Delhi,UT,2020,168
+Delhi,UT,2021,356
+Delhi,UT,2022,685
+Delhi,UT,2023,407
+Delhi,UT,2024,404
+Jammu and Kashmir,UT,2020,120
+Jammu and Kashmir,UT,2021,154
+Jammu and Kashmir,UT,2022,173
+Jammu and Kashmir,UT,2023,185
+Jammu and Kashmir,UT,2024,114
+Ladakh,UT,2020,1
+Ladakh,UT,2021,5
+Ladakh,UT,2022,3
+Ladakh,UT,2023,1
+Ladakh,UT,2024,1
+Lakshadweep,UT,2020,3
+Lakshadweep,UT,2021,1
+Lakshadweep,UT,2022,1
+Lakshadweep,UT,2023,1
+Lakshadweep,UT,2024,0
+Puducherry,UT,2020,10
+Puducherry,UT,2021,0
+Puducherry,UT,2022,64
+Puducherry,UT,2023,147
+Puducherry,UT,2024,142

@@ -1,0 +1,1153 @@
+date,state,category,cases_count,financial_loss,data_source
+2023-01-01,Karnataka,Online Financial Fraud,172,5309944.94,Synthetic Sample
+2023-02-01,Karnataka,Online Financial Fraud,193,8103457.27,Synthetic Sample
+2023-03-01,Karnataka,Online Financial Fraud,141,7607198.32,Synthetic Sample
+2023-04-01,Karnataka,Online Financial Fraud,189,8656344.61,Synthetic Sample
+2023-05-01,Karnataka,Online Financial Fraud,182,5708720.35,Synthetic Sample
+2023-06-01,Karnataka,Online Financial Fraud,195,10110924.43,Synthetic Sample
+2023-07-01,Karnataka,Online Financial Fraud,171,8101766.14,Synthetic Sample
+2023-08-01,Karnataka,Online Financial Fraud,174,3788200.12,Synthetic Sample
+2023-09-01,Karnataka,Online Financial Fraud,173,2550736.57,Synthetic Sample
+2023-10-01,Karnataka,Online Financial Fraud,190,7440698.14,Synthetic Sample
+2023-11-01,Karnataka,Online Financial Fraud,180,4904030.99,Synthetic Sample
+2023-12-01,Karnataka,Online Financial Fraud,229,11542563.68,Synthetic Sample
+2024-01-01,Karnataka,Online Financial Fraud,205,4175740.21,Synthetic Sample
+2024-02-01,Karnataka,Online Financial Fraud,244,3387589.11,Synthetic Sample
+2024-03-01,Karnataka,Online Financial Fraud,249,10301405.14,Synthetic Sample
+2024-04-01,Karnataka,Online Financial Fraud,299,16027272.63,Synthetic Sample
+2024-05-01,Karnataka,Online Financial Fraud,218,6088689.28,Synthetic Sample
+2024-06-01,Karnataka,Online Financial Fraud,240,4835344.43,Synthetic Sample
+2024-07-01,Karnataka,Online Financial Fraud,211,6848070.8,Synthetic Sample
+2024-08-01,Karnataka,Online Financial Fraud,187,7629974.33,Synthetic Sample
+2024-09-01,Karnataka,Online Financial Fraud,225,10756161.55,Synthetic Sample
+2024-10-01,Karnataka,Online Financial Fraud,184,4679444.87,Synthetic Sample
+2024-11-01,Karnataka,Online Financial Fraud,210,9787022.15,Synthetic Sample
+2024-12-01,Karnataka,Online Financial Fraud,250,6099527.12,Synthetic Sample
+2023-01-01,Karnataka,UPI Fraud,184,3313721.65,Synthetic Sample
+2023-02-01,Karnataka,UPI Fraud,192,2364782.9,Synthetic Sample
+2023-03-01,Karnataka,UPI Fraud,191,7752420.09,Synthetic Sample
+2023-04-01,Karnataka,UPI Fraud,154,7017987.64,Synthetic Sample
+2023-05-01,Karnataka,UPI Fraud,173,6306865.76,Synthetic Sample
+2023-06-01,Karnataka,UPI Fraud,171,2894139.63,Synthetic Sample
+2023-07-01,Karnataka,UPI Fraud,152,4903084.8,Synthetic Sample
+2023-08-01,Karnataka,UPI Fraud,132,5926133.51,Synthetic Sample
+2023-09-01,Karnataka,UPI Fraud,169,6050861.5,Synthetic Sample
+2023-10-01,Karnataka,UPI Fraud,187,4688062.74,Synthetic Sample
+2023-11-01,Karnataka,UPI Fraud,177,5447856.05,Synthetic Sample
+2023-12-01,Karnataka,UPI Fraud,221,6534247.7,Synthetic Sample
+2024-01-01,Karnataka,UPI Fraud,183,4036869.81,Synthetic Sample
+2024-02-01,Karnataka,UPI Fraud,204,4916299.5,Synthetic Sample
+2024-03-01,Karnataka,UPI Fraud,241,9751440.84,Synthetic Sample
+2024-04-01,Karnataka,UPI Fraud,226,10329922.8,Synthetic Sample
+2024-05-01,Karnataka,UPI Fraud,250,7368658.76,Synthetic Sample
+2024-06-01,Karnataka,UPI Fraud,236,4526441.19,Synthetic Sample
+2024-07-01,Karnataka,UPI Fraud,204,3237899.83,Synthetic Sample
+2024-08-01,Karnataka,UPI Fraud,178,5671208.32,Synthetic Sample
+2024-09-01,Karnataka,UPI Fraud,195,6541260.44,Synthetic Sample
+2024-10-01,Karnataka,UPI Fraud,227,9520783.18,Synthetic Sample
+2024-11-01,Karnataka,UPI Fraud,247,7010826.44,Synthetic Sample
+2024-12-01,Karnataka,UPI Fraud,561,21936306.99,Synthetic Sample
+2023-01-01,Karnataka,Phishing,133,2097269.89,Synthetic Sample
+2023-02-01,Karnataka,Phishing,149,7950878.34,Synthetic Sample
+2023-03-01,Karnataka,Phishing,193,8122869.5,Synthetic Sample
+2023-04-01,Karnataka,Phishing,178,9554075.99,Synthetic Sample
+2023-05-01,Karnataka,Phishing,175,7494598.67,Synthetic Sample
+2023-06-01,Karnataka,Phishing,157,3721902.78,Synthetic Sample
+2023-07-01,Karnataka,Phishing,150,7621785.46,Synthetic Sample
+2023-08-01,Karnataka,Phishing,182,3767695.69,Synthetic Sample
+2023-09-01,Karnataka,Phishing,174,6421720.81,Synthetic Sample
+2023-10-01,Karnataka,Phishing,160,7813506.27,Synthetic Sample
+2023-11-01,Karnataka,Phishing,186,7986264.72,Synthetic Sample
+2023-12-01,Karnataka,Phishing,206,8028701.71,Synthetic Sample
+2024-01-01,Karnataka,Phishing,258,10305398.2,Synthetic Sample
+2024-02-01,Karnataka,Phishing,201,6005823.38,Synthetic Sample
+2024-03-01,Karnataka,Phishing,243,8077710.07,Synthetic Sample
+2024-04-01,Karnataka,Phishing,262,4772209.51,Synthetic Sample
+2024-05-01,Karnataka,Phishing,274,10211628.35,Synthetic Sample
+2024-06-01,Karnataka,Phishing,206,10666714.01,Synthetic Sample
+2024-07-01,Karnataka,Phishing,204,5490741.93,Synthetic Sample
+2024-08-01,Karnataka,Phishing,223,2894666.32,Synthetic Sample
+2024-09-01,Karnataka,Phishing,170,5565638.12,Synthetic Sample
+2024-10-01,Karnataka,Phishing,222,3453740.58,Synthetic Sample
+2024-11-01,Karnataka,Phishing,283,9367413.41,Synthetic Sample
+2024-12-01,Karnataka,Phishing,259,9475335.32,Synthetic Sample
+2023-01-01,Karnataka,Identity Theft,62,1455757.12,Synthetic Sample
+2023-02-01,Karnataka,Identity Theft,80,2751113.06,Synthetic Sample
+2023-03-01,Karnataka,Identity Theft,85,1098992.15,Synthetic Sample
+2023-04-01,Karnataka,Identity Theft,105,5306165.88,Synthetic Sample
+2023-05-01,Karnataka,Identity Theft,90,3224119.88,Synthetic Sample
+2023-06-01,Karnataka,Identity Theft,70,2863442.68,Synthetic Sample
+2023-07-01,Karnataka,Identity Theft,84,3633904.55,Synthetic Sample
+2023-08-01,Karnataka,Identity Theft,84,1397160.3,Synthetic Sample
+2023-09-01,Karnataka,Identity Theft,78,1708137.73,Synthetic Sample
+2023-10-01,Karnataka,Identity Theft,76,2725257.87,Synthetic Sample
+2023-11-01,Karnataka,Identity Theft,116,5530991.24,Synthetic Sample
+2023-12-01,Karnataka,Identity Theft,110,2820066.96,Synthetic Sample
+2024-01-01,Karnataka,Identity Theft,120,2941136.04,Synthetic Sample
+2024-02-01,Karnataka,Identity Theft,113,2599734.38,Synthetic Sample
+2024-03-01,Karnataka,Identity Theft,109,2079516.84,Synthetic Sample
+2024-04-01,Karnataka,Identity Theft,113,3470136.61,Synthetic Sample
+2024-05-01,Karnataka,Identity Theft,99,4983870.12,Synthetic Sample
+2024-06-01,Karnataka,Identity Theft,133,6690442.26,Synthetic Sample
+2024-07-01,Karnataka,Identity Theft,105,3602645.5,Synthetic Sample
+2024-08-01,Karnataka,Identity Theft,120,5423584.15,Synthetic Sample
+2024-09-01,Karnataka,Identity Theft,98,2750593.67,Synthetic Sample
+2024-10-01,Karnataka,Identity Theft,113,4984650.72,Synthetic Sample
+2024-11-01,Karnataka,Identity Theft,117,6117106.96,Synthetic Sample
+2024-12-01,Karnataka,Identity Theft,103,1779694.88,Synthetic Sample
+2023-01-01,Karnataka,Ransomware,100,1859122.56,Synthetic Sample
+2023-02-01,Karnataka,Ransomware,85,3210744.1,Synthetic Sample
+2023-03-01,Karnataka,Ransomware,80,2027513.43,Synthetic Sample
+2023-04-01,Karnataka,Ransomware,100,5378853.63,Synthetic Sample
+2023-05-01,Karnataka,Ransomware,91,1655070.93,Synthetic Sample
+2023-06-01,Karnataka,Ransomware,92,2012519.25,Synthetic Sample
+2023-07-01,Karnataka,Ransomware,86,3537981.78,Synthetic Sample
+2023-08-01,Karnataka,Ransomware,62,2093875.6,Synthetic Sample
+2023-09-01,Karnataka,Ransomware,74,2737113.05,Synthetic Sample
+2023-10-01,Karnataka,Ransomware,77,3586456.31,Synthetic Sample
+2023-11-01,Karnataka,Ransomware,102,4465183.84,Synthetic Sample
+2023-12-01,Karnataka,Ransomware,100,1732141.36,Synthetic Sample
+2024-01-01,Karnataka,Ransomware,114,3316928.31,Synthetic Sample
+2024-02-01,Karnataka,Ransomware,110,3631002.53,Synthetic Sample
+2024-03-01,Karnataka,Ransomware,126,6689566.81,Synthetic Sample
+2024-04-01,Karnataka,Ransomware,117,6056711.21,Synthetic Sample
+2024-05-01,Karnataka,Ransomware,113,4053707.29,Synthetic Sample
+2024-06-01,Karnataka,Ransomware,114,1887109.07,Synthetic Sample
+2024-07-01,Karnataka,Ransomware,108,3242366.9,Synthetic Sample
+2024-08-01,Karnataka,Ransomware,135,5080027.02,Synthetic Sample
+2024-09-01,Karnataka,Ransomware,93,4332639.3,Synthetic Sample
+2024-10-01,Karnataka,Ransomware,88,4025544.89,Synthetic Sample
+2024-11-01,Karnataka,Ransomware,119,1986489.83,Synthetic Sample
+2024-12-01,Karnataka,Ransomware,113,5227734.23,Synthetic Sample
+2023-01-01,Karnataka,Social Media Fraud,62,2159031.73,Synthetic Sample
+2023-02-01,Karnataka,Social Media Fraud,77,3797083.68,Synthetic Sample
+2023-03-01,Karnataka,Social Media Fraud,117,3479647.57,Synthetic Sample
+2023-04-01,Karnataka,Social Media Fraud,83,3322741.83,Synthetic Sample
+2023-05-01,Karnataka,Social Media Fraud,72,2269264.75,Synthetic Sample
+2023-06-01,Karnataka,Social Media Fraud,111,2461589.46,Synthetic Sample
+2023-07-01,Karnataka,Social Media Fraud,74,3486321.81,Synthetic Sample
+2023-08-01,Karnataka,Social Media Fraud,111,1649685.42,Synthetic Sample
+2023-09-01,Karnataka,Social Media Fraud,79,1444550.51,Synthetic Sample
+2023-10-01,Karnataka,Social Media Fraud,104,2635816.66,Synthetic Sample
+2023-11-01,Karnataka,Social Media Fraud,89,4592554.0,Synthetic Sample
+2023-12-01,Karnataka,Social Media Fraud,105,2545511.17,Synthetic Sample
+2024-01-01,Karnataka,Social Media Fraud,106,1798403.71,Synthetic Sample
+2024-02-01,Karnataka,Social Media Fraud,111,1596402.29,Synthetic Sample
+2024-03-01,Karnataka,Social Media Fraud,122,1744041.62,Synthetic Sample
+2024-04-01,Karnataka,Social Media Fraud,126,5200111.31,Synthetic Sample
+2024-05-01,Karnataka,Social Media Fraud,119,3055160.44,Synthetic Sample
+2024-06-01,Karnataka,Social Media Fraud,112,5558023.8,Synthetic Sample
+2024-07-01,Karnataka,Social Media Fraud,98,1359203.91,Synthetic Sample
+2024-08-01,Karnataka,Social Media Fraud,102,2317813.91,Synthetic Sample
+2024-09-01,Karnataka,Social Media Fraud,123,3677611.97,Synthetic Sample
+2024-10-01,Karnataka,Social Media Fraud,97,2722344.57,Synthetic Sample
+2024-11-01,Karnataka,Social Media Fraud,118,1931883.24,Synthetic Sample
+2024-12-01,Karnataka,Social Media Fraud,141,2007044.8,Synthetic Sample
+2023-01-01,Karnataka,Investment Scams,88,1431044.13,Synthetic Sample
+2023-02-01,Karnataka,Investment Scams,99,5030594.43,Synthetic Sample
+2023-03-01,Karnataka,Investment Scams,80,3718969.03,Synthetic Sample
+2023-04-01,Karnataka,Investment Scams,96,3804170.96,Synthetic Sample
+2023-05-01,Karnataka,Investment Scams,88,1565145.56,Synthetic Sample
+2023-06-01,Karnataka,Investment Scams,86,2933596.17,Synthetic Sample
+2023-07-01,Karnataka,Investment Scams,100,3190037.27,Synthetic Sample
+2023-08-01,Karnataka,Investment Scams,80,3160097.65,Synthetic Sample
+2023-09-01,Karnataka,Investment Scams,86,1548863.58,Synthetic Sample
+2023-10-01,Karnataka,Investment Scams,68,2034984.51,Synthetic Sample
+2023-11-01,Karnataka,Investment Scams,111,3086133.87,Synthetic Sample
+2023-12-01,Karnataka,Investment Scams,110,2869054.02,Synthetic Sample
+2024-01-01,Karnataka,Investment Scams,107,4439105.13,Synthetic Sample
+2024-02-01,Karnataka,Investment Scams,110,5808097.99,Synthetic Sample
+2024-03-01,Karnataka,Investment Scams,127,4150251.85,Synthetic Sample
+2024-04-01,Karnataka,Investment Scams,136,4763222.65,Synthetic Sample
+2024-05-01,Karnataka,Investment Scams,141,5648637.05,Synthetic Sample
+2024-06-01,Karnataka,Investment Scams,123,4293568.12,Synthetic Sample
+2024-07-01,Karnataka,Investment Scams,108,2634194.67,Synthetic Sample
+2024-08-01,Karnataka,Investment Scams,116,2401594.11,Synthetic Sample
+2024-09-01,Karnataka,Investment Scams,113,5538233.95,Synthetic Sample
+2024-10-01,Karnataka,Investment Scams,108,4149179.52,Synthetic Sample
+2024-11-01,Karnataka,Investment Scams,125,5400721.5,Synthetic Sample
+2024-12-01,Karnataka,Investment Scams,134,7000885.26,Synthetic Sample
+2023-01-01,Karnataka,Job-Related Fraud,82,4365011.75,Synthetic Sample
+2023-02-01,Karnataka,Job-Related Fraud,83,3114851.07,Synthetic Sample
+2023-03-01,Karnataka,Job-Related Fraud,99,4572803.87,Synthetic Sample
+2023-04-01,Karnataka,Job-Related Fraud,82,1877429.71,Synthetic Sample
+2023-05-01,Karnataka,Job-Related Fraud,78,1254795.01,Synthetic Sample
+2023-06-01,Karnataka,Job-Related Fraud,92,3338944.62,Synthetic Sample
+2023-07-01,Karnataka,Job-Related Fraud,91,2915399.9,Synthetic Sample
+2023-08-01,Karnataka,Job-Related Fraud,86,3856988.7,Synthetic Sample
+2023-09-01,Karnataka,Job-Related Fraud,87,2885145.18,Synthetic Sample
+2023-10-01,Karnataka,Job-Related Fraud,65,3382805.28,Synthetic Sample
+2023-11-01,Karnataka,Job-Related Fraud,99,1686509.88,Synthetic Sample
+2023-12-01,Karnataka,Job-Related Fraud,118,4753998.31,Synthetic Sample
+2024-01-01,Karnataka,Job-Related Fraud,119,5390202.69,Synthetic Sample
+2024-02-01,Karnataka,Job-Related Fraud,126,3319649.37,Synthetic Sample
+2024-03-01,Karnataka,Job-Related Fraud,122,5464243.64,Synthetic Sample
+2024-04-01,Karnataka,Job-Related Fraud,123,3402211.58,Synthetic Sample
+2024-05-01,Karnataka,Job-Related Fraud,114,2140612.3,Synthetic Sample
+2024-06-01,Karnataka,Job-Related Fraud,117,6113657.27,Synthetic Sample
+2024-07-01,Karnataka,Job-Related Fraud,93,2648895.97,Synthetic Sample
+2024-08-01,Karnataka,Job-Related Fraud,122,4365001.62,Synthetic Sample
+2024-09-01,Karnataka,Job-Related Fraud,93,4236425.67,Synthetic Sample
+2024-10-01,Karnataka,Job-Related Fraud,118,3325647.97,Synthetic Sample
+2024-11-01,Karnataka,Job-Related Fraud,132,5658007.1,Synthetic Sample
+2024-12-01,Karnataka,Job-Related Fraud,136,2324862.72,Synthetic Sample
+2023-01-01,Maharashtra,Online Financial Fraud,190,7484893.63,Synthetic Sample
+2023-02-01,Maharashtra,Online Financial Fraud,120,4475411.28,Synthetic Sample
+2023-03-01,Maharashtra,Online Financial Fraud,156,1954526.42,Synthetic Sample
+2023-04-01,Maharashtra,Online Financial Fraud,192,9118498.36,Synthetic Sample
+2023-05-01,Maharashtra,Online Financial Fraud,139,4408741.88,Synthetic Sample
+2023-06-01,Maharashtra,Online Financial Fraud,142,3547568.65,Synthetic Sample
+2023-07-01,Maharashtra,Online Financial Fraud,161,7340898.61,Synthetic Sample
+2023-08-01,Maharashtra,Online Financial Fraud,122,6694443.82,Synthetic Sample
+2023-09-01,Maharashtra,Online Financial Fraud,149,3607001.36,Synthetic Sample
+2023-10-01,Maharashtra,Online Financial Fraud,162,2685318.46,Synthetic Sample
+2023-11-01,Maharashtra,Online Financial Fraud,167,2653454.86,Synthetic Sample
+2023-12-01,Maharashtra,Online Financial Fraud,183,2424197.09,Synthetic Sample
+2024-01-01,Maharashtra,Online Financial Fraud,177,3212539.49,Synthetic Sample
+2024-02-01,Maharashtra,Online Financial Fraud,210,4309784.17,Synthetic Sample
+2024-03-01,Maharashtra,Online Financial Fraud,202,8124352.88,Synthetic Sample
+2024-04-01,Maharashtra,Online Financial Fraud,206,2520097.47,Synthetic Sample
+2024-05-01,Maharashtra,Online Financial Fraud,228,8676490.44,Synthetic Sample
+2024-06-01,Maharashtra,Online Financial Fraud,168,3739305.58,Synthetic Sample
+2024-07-01,Maharashtra,Online Financial Fraud,137,1981153.36,Synthetic Sample
+2024-08-01,Maharashtra,Online Financial Fraud,202,10482831.11,Synthetic Sample
+2024-09-01,Maharashtra,Online Financial Fraud,189,7941627.61,Synthetic Sample
+2024-10-01,Maharashtra,Online Financial Fraud,222,3047284.31,Synthetic Sample
+2024-11-01,Maharashtra,Online Financial Fraud,185,3213767.87,Synthetic Sample
+2024-12-01,Maharashtra,Online Financial Fraud,218,9601393.51,Synthetic Sample
+2023-01-01,Maharashtra,UPI Fraud,150,7289795.59,Synthetic Sample
+2023-02-01,Maharashtra,UPI Fraud,147,6407539.92,Synthetic Sample
+2023-03-01,Maharashtra,UPI Fraud,147,3475466.07,Synthetic Sample
+2023-04-01,Maharashtra,UPI Fraud,182,9855082.65,Synthetic Sample
+2023-05-01,Maharashtra,UPI Fraud,136,1950717.84,Synthetic Sample
+2023-06-01,Maharashtra,UPI Fraud,138,1907308.17,Synthetic Sample
+2023-07-01,Maharashtra,UPI Fraud,149,6334268.07,Synthetic Sample
+2023-08-01,Maharashtra,UPI Fraud,164,2614816.53,Synthetic Sample
+2023-09-01,Maharashtra,UPI Fraud,138,7471481.28,Synthetic Sample
+2023-10-01,Maharashtra,UPI Fraud,142,6491598.27,Synthetic Sample
+2023-11-01,Maharashtra,UPI Fraud,161,5894816.24,Synthetic Sample
+2023-12-01,Maharashtra,UPI Fraud,186,9798303.58,Synthetic Sample
+2024-01-01,Maharashtra,UPI Fraud,185,6818126.95,Synthetic Sample
+2024-02-01,Maharashtra,UPI Fraud,231,9220832.93,Synthetic Sample
+2024-03-01,Maharashtra,UPI Fraud,240,4411890.38,Synthetic Sample
+2024-04-01,Maharashtra,UPI Fraud,209,6139057.07,Synthetic Sample
+2024-05-01,Maharashtra,UPI Fraud,256,4384346.53,Synthetic Sample
+2024-06-01,Maharashtra,UPI Fraud,201,4815406.94,Synthetic Sample
+2024-07-01,Maharashtra,UPI Fraud,215,6535965.21,Synthetic Sample
+2024-08-01,Maharashtra,UPI Fraud,192,7543497.99,Synthetic Sample
+2024-09-01,Maharashtra,UPI Fraud,192,5678913.35,Synthetic Sample
+2024-10-01,Maharashtra,UPI Fraud,155,5781061.15,Synthetic Sample
+2024-11-01,Maharashtra,UPI Fraud,177,2398451.4,Synthetic Sample
+2024-12-01,Maharashtra,UPI Fraud,213,6898581.17,Synthetic Sample
+2023-01-01,Maharashtra,Phishing,168,6151436.11,Synthetic Sample
+2023-02-01,Maharashtra,Phishing,165,6960705.47,Synthetic Sample
+2023-03-01,Maharashtra,Phishing,159,6368684.81,Synthetic Sample
+2023-04-01,Maharashtra,Phishing,178,8163006.23,Synthetic Sample
+2023-05-01,Maharashtra,Phishing,184,5621380.76,Synthetic Sample
+2023-06-01,Maharashtra,Phishing,158,4346305.93,Synthetic Sample
+2023-07-01,Maharashtra,Phishing,155,6770143.41,Synthetic Sample
+2023-08-01,Maharashtra,Phishing,149,7689213.46,Synthetic Sample
+2023-09-01,Maharashtra,Phishing,147,5052659.0,Synthetic Sample
+2023-10-01,Maharashtra,Phishing,139,3547471.78,Synthetic Sample
+2023-11-01,Maharashtra,Phishing,148,4920717.44,Synthetic Sample
+2023-12-01,Maharashtra,Phishing,192,2898920.32,Synthetic Sample
+2024-01-01,Maharashtra,Phishing,218,3136893.65,Synthetic Sample
+2024-02-01,Maharashtra,Phishing,198,5220783.16,Synthetic Sample
+2024-03-01,Maharashtra,Phishing,204,5201472.64,Synthetic Sample
+2024-04-01,Maharashtra,Phishing,166,2096806.14,Synthetic Sample
+2024-05-01,Maharashtra,Phishing,158,7715387.27,Synthetic Sample
+2024-06-01,Maharashtra,Phishing,232,4316442.28,Synthetic Sample
+2024-07-01,Maharashtra,Phishing,174,2983390.06,Synthetic Sample
+2024-08-01,Maharashtra,Phishing,119,6332282.12,Synthetic Sample
+2024-09-01,Maharashtra,Phishing,238,10757721.46,Synthetic Sample
+2024-10-01,Maharashtra,Phishing,178,7399388.29,Synthetic Sample
+2024-11-01,Maharashtra,Phishing,166,4760414.02,Synthetic Sample
+2024-12-01,Maharashtra,Phishing,223,2778867.39,Synthetic Sample
+2023-01-01,Maharashtra,Identity Theft,81,2800882.56,Synthetic Sample
+2023-02-01,Maharashtra,Identity Theft,86,1645523.6,Synthetic Sample
+2023-03-01,Maharashtra,Identity Theft,91,4962477.44,Synthetic Sample
+2023-04-01,Maharashtra,Identity Theft,73,3509839.89,Synthetic Sample
+2023-05-01,Maharashtra,Identity Theft,95,1718419.2,Synthetic Sample
+2023-06-01,Maharashtra,Identity Theft,92,2657017.66,Synthetic Sample
+2023-07-01,Maharashtra,Identity Theft,89,3958648.57,Synthetic Sample
+2023-08-01,Maharashtra,Identity Theft,76,2445760.42,Synthetic Sample
+2023-09-01,Maharashtra,Identity Theft,71,1404369.07,Synthetic Sample
+2023-10-01,Maharashtra,Identity Theft,73,1016153.49,Synthetic Sample
+2023-11-01,Maharashtra,Identity Theft,67,1645422.93,Synthetic Sample
+2023-12-01,Maharashtra,Identity Theft,83,3089022.82,Synthetic Sample
+2024-01-01,Maharashtra,Identity Theft,69,1077570.2,Synthetic Sample
+2024-02-01,Maharashtra,Identity Theft,82,3958492.64,Synthetic Sample
+2024-03-01,Maharashtra,Identity Theft,109,4350561.6,Synthetic Sample
+2024-04-01,Maharashtra,Identity Theft,103,4614897.47,Synthetic Sample
+2024-05-01,Maharashtra,Identity Theft,106,2943001.02,Synthetic Sample
+2024-06-01,Maharashtra,Identity Theft,108,2867791.91,Synthetic Sample
+2024-07-01,Maharashtra,Identity Theft,100,3275061.79,Synthetic Sample
+2024-08-01,Maharashtra,Identity Theft,96,4669120.05,Synthetic Sample
+2024-09-01,Maharashtra,Identity Theft,91,4651077.93,Synthetic Sample
+2024-10-01,Maharashtra,Identity Theft,87,4224876.15,Synthetic Sample
+2024-11-01,Maharashtra,Identity Theft,87,2910074.24,Synthetic Sample
+2024-12-01,Maharashtra,Identity Theft,103,1700955.16,Synthetic Sample
+2023-01-01,Maharashtra,Ransomware,74,3806968.47,Synthetic Sample
+2023-02-01,Maharashtra,Ransomware,80,1570622.64,Synthetic Sample
+2023-03-01,Maharashtra,Ransomware,91,1841742.58,Synthetic Sample
+2023-04-01,Maharashtra,Ransomware,81,4202344.78,Synthetic Sample
+2023-05-01,Maharashtra,Ransomware,87,2194488.71,Synthetic Sample
+2023-06-01,Maharashtra,Ransomware,65,800443.91,Synthetic Sample
+2023-07-01,Maharashtra,Ransomware,78,3293974.24,Synthetic Sample
+2023-08-01,Maharashtra,Ransomware,75,4066324.18,Synthetic Sample
+2023-09-01,Maharashtra,Ransomware,86,2797816.72,Synthetic Sample
+2023-10-01,Maharashtra,Ransomware,75,3813232.39,Synthetic Sample
+2023-11-01,Maharashtra,Ransomware,58,3098248.79,Synthetic Sample
+2023-12-01,Maharashtra,Ransomware,86,4237431.72,Synthetic Sample
+2024-01-01,Maharashtra,Ransomware,105,4566846.97,Synthetic Sample
+2024-02-01,Maharashtra,Ransomware,88,3148944.79,Synthetic Sample
+2024-03-01,Maharashtra,Ransomware,109,5853523.45,Synthetic Sample
+2024-04-01,Maharashtra,Ransomware,91,2219837.12,Synthetic Sample
+2024-05-01,Maharashtra,Ransomware,127,5619660.1,Synthetic Sample
+2024-06-01,Maharashtra,Ransomware,95,1646008.03,Synthetic Sample
+2024-07-01,Maharashtra,Ransomware,81,3679486.11,Synthetic Sample
+2024-08-01,Maharashtra,Ransomware,87,4730905.77,Synthetic Sample
+2024-09-01,Maharashtra,Ransomware,95,5134790.86,Synthetic Sample
+2024-10-01,Maharashtra,Ransomware,102,4705089.91,Synthetic Sample
+2024-11-01,Maharashtra,Ransomware,118,4234412.72,Synthetic Sample
+2024-12-01,Maharashtra,Ransomware,102,5279741.51,Synthetic Sample
+2023-01-01,Maharashtra,Social Media Fraud,81,1100769.04,Synthetic Sample
+2023-02-01,Maharashtra,Social Media Fraud,63,887924.16,Synthetic Sample
+2023-03-01,Maharashtra,Social Media Fraud,72,2954746.23,Synthetic Sample
+2023-04-01,Maharashtra,Social Media Fraud,69,3123629.27,Synthetic Sample
+2023-05-01,Maharashtra,Social Media Fraud,74,3240870.93,Synthetic Sample
+2023-06-01,Maharashtra,Social Media Fraud,85,1198962.36,Synthetic Sample
+2023-07-01,Maharashtra,Social Media Fraud,70,2711912.3,Synthetic Sample
+2023-08-01,Maharashtra,Social Media Fraud,70,853545.38,Synthetic Sample
+2023-09-01,Maharashtra,Social Media Fraud,76,3125375.22,Synthetic Sample
+2023-10-01,Maharashtra,Social Media Fraud,81,2369921.41,Synthetic Sample
+2023-11-01,Maharashtra,Social Media Fraud,78,3188589.36,Synthetic Sample
+2023-12-01,Maharashtra,Social Media Fraud,78,3796227.91,Synthetic Sample
+2024-01-01,Maharashtra,Social Media Fraud,115,5599789.4,Synthetic Sample
+2024-02-01,Maharashtra,Social Media Fraud,97,3626225.77,Synthetic Sample
+2024-03-01,Maharashtra,Social Media Fraud,102,2429382.67,Synthetic Sample
+2024-04-01,Maharashtra,Social Media Fraud,104,2086918.95,Synthetic Sample
+2024-05-01,Maharashtra,Social Media Fraud,111,2964017.28,Synthetic Sample
+2024-06-01,Maharashtra,Social Media Fraud,82,3831003.84,Synthetic Sample
+2024-07-01,Maharashtra,Social Media Fraud,119,2944484.65,Synthetic Sample
+2024-08-01,Maharashtra,Social Media Fraud,89,1591615.03,Synthetic Sample
+2024-09-01,Maharashtra,Social Media Fraud,99,5434698.22,Synthetic Sample
+2024-10-01,Maharashtra,Social Media Fraud,81,3045126.32,Synthetic Sample
+2024-11-01,Maharashtra,Social Media Fraud,104,5341216.06,Synthetic Sample
+2024-12-01,Maharashtra,Social Media Fraud,135,2399999.93,Synthetic Sample
+2023-01-01,Maharashtra,Investment Scams,89,1325046.84,Synthetic Sample
+2023-02-01,Maharashtra,Investment Scams,85,1084579.39,Synthetic Sample
+2023-03-01,Maharashtra,Investment Scams,74,2907107.12,Synthetic Sample
+2023-04-01,Maharashtra,Investment Scams,95,2857259.54,Synthetic Sample
+2023-05-01,Maharashtra,Investment Scams,65,2881736.92,Synthetic Sample
+2023-06-01,Maharashtra,Investment Scams,70,1696468.03,Synthetic Sample
+2023-07-01,Maharashtra,Investment Scams,75,1658188.2,Synthetic Sample
+2023-08-01,Maharashtra,Investment Scams,59,3014297.43,Synthetic Sample
+2023-09-01,Maharashtra,Investment Scams,69,3030457.36,Synthetic Sample
+2023-10-01,Maharashtra,Investment Scams,84,3368222.42,Synthetic Sample
+2023-11-01,Maharashtra,Investment Scams,75,1678424.9,Synthetic Sample
+2023-12-01,Maharashtra,Investment Scams,98,1831030.75,Synthetic Sample
+2024-01-01,Maharashtra,Investment Scams,124,4481861.45,Synthetic Sample
+2024-02-01,Maharashtra,Investment Scams,107,4890374.73,Synthetic Sample
+2024-03-01,Maharashtra,Investment Scams,116,3767571.46,Synthetic Sample
+2024-04-01,Maharashtra,Investment Scams,122,5002938.36,Synthetic Sample
+2024-05-01,Maharashtra,Investment Scams,98,1956345.76,Synthetic Sample
+2024-06-01,Maharashtra,Investment Scams,109,1785577.92,Synthetic Sample
+2024-07-01,Maharashtra,Investment Scams,90,4777202.29,Synthetic Sample
+2024-08-01,Maharashtra,Investment Scams,96,2939310.45,Synthetic Sample
+2024-09-01,Maharashtra,Investment Scams,103,5486841.36,Synthetic Sample
+2024-10-01,Maharashtra,Investment Scams,86,1183910.49,Synthetic Sample
+2024-11-01,Maharashtra,Investment Scams,74,1096517.84,Synthetic Sample
+2024-12-01,Maharashtra,Investment Scams,98,3350793.99,Synthetic Sample
+2023-01-01,Maharashtra,Job-Related Fraud,84,1192069.26,Synthetic Sample
+2023-02-01,Maharashtra,Job-Related Fraud,69,1968824.49,Synthetic Sample
+2023-03-01,Maharashtra,Job-Related Fraud,93,3908060.71,Synthetic Sample
+2023-04-01,Maharashtra,Job-Related Fraud,74,1849191.73,Synthetic Sample
+2023-05-01,Maharashtra,Job-Related Fraud,79,2363222.92,Synthetic Sample
+2023-06-01,Maharashtra,Job-Related Fraud,79,1328703.05,Synthetic Sample
+2023-07-01,Maharashtra,Job-Related Fraud,66,795499.43,Synthetic Sample
+2023-08-01,Maharashtra,Job-Related Fraud,72,2379498.21,Synthetic Sample
+2023-09-01,Maharashtra,Job-Related Fraud,60,1832823.71,Synthetic Sample
+2023-10-01,Maharashtra,Job-Related Fraud,74,3564710.19,Synthetic Sample
+2023-11-01,Maharashtra,Job-Related Fraud,81,2095234.21,Synthetic Sample
+2023-12-01,Maharashtra,Job-Related Fraud,65,2121218.2,Synthetic Sample
+2024-01-01,Maharashtra,Job-Related Fraud,86,1876079.13,Synthetic Sample
+2024-02-01,Maharashtra,Job-Related Fraud,106,5512693.09,Synthetic Sample
+2024-03-01,Maharashtra,Job-Related Fraud,91,2894991.47,Synthetic Sample
+2024-04-01,Maharashtra,Job-Related Fraud,112,2068586.52,Synthetic Sample
+2024-05-01,Maharashtra,Job-Related Fraud,111,1991654.24,Synthetic Sample
+2024-06-01,Maharashtra,Job-Related Fraud,103,1277011.57,Synthetic Sample
+2024-07-01,Maharashtra,Job-Related Fraud,104,1387899.87,Synthetic Sample
+2024-08-01,Maharashtra,Job-Related Fraud,75,2899981.45,Synthetic Sample
+2024-09-01,Maharashtra,Job-Related Fraud,104,3793516.29,Synthetic Sample
+2024-10-01,Maharashtra,Job-Related Fraud,84,4076160.42,Synthetic Sample
+2024-11-01,Maharashtra,Job-Related Fraud,103,5015573.34,Synthetic Sample
+2024-12-01,Maharashtra,Job-Related Fraud,134,2545727.97,Synthetic Sample
+2023-01-01,Telangana,Online Financial Fraud,125,6098267.04,Synthetic Sample
+2023-02-01,Telangana,Online Financial Fraud,140,7211137.96,Synthetic Sample
+2023-03-01,Telangana,Online Financial Fraud,127,4819300.95,Synthetic Sample
+2023-04-01,Telangana,Online Financial Fraud,178,4903197.15,Synthetic Sample
+2023-05-01,Telangana,Online Financial Fraud,128,3288468.74,Synthetic Sample
+2023-06-01,Telangana,Online Financial Fraud,149,5636902.22,Synthetic Sample
+2023-07-01,Telangana,Online Financial Fraud,153,4559877.67,Synthetic Sample
+2023-08-01,Telangana,Online Financial Fraud,141,2165571.19,Synthetic Sample
+2023-09-01,Telangana,Online Financial Fraud,135,3631308.59,Synthetic Sample
+2023-10-01,Telangana,Online Financial Fraud,137,2618888.38,Synthetic Sample
+2023-11-01,Telangana,Online Financial Fraud,123,5221094.55,Synthetic Sample
+2023-12-01,Telangana,Online Financial Fraud,190,4871141.41,Synthetic Sample
+2024-01-01,Telangana,Online Financial Fraud,175,6568574.87,Synthetic Sample
+2024-02-01,Telangana,Online Financial Fraud,180,3272382.44,Synthetic Sample
+2024-03-01,Telangana,Online Financial Fraud,162,3148727.46,Synthetic Sample
+2024-04-01,Telangana,Online Financial Fraud,188,10273504.86,Synthetic Sample
+2024-05-01,Telangana,Online Financial Fraud,182,2313753.53,Synthetic Sample
+2024-06-01,Telangana,Online Financial Fraud,213,7910707.08,Synthetic Sample
+2024-07-01,Telangana,Online Financial Fraud,168,8498111.09,Synthetic Sample
+2024-08-01,Telangana,Online Financial Fraud,164,5749285.31,Synthetic Sample
+2024-09-01,Telangana,Online Financial Fraud,142,3372080.99,Synthetic Sample
+2024-10-01,Telangana,Online Financial Fraud,153,5747660.3,Synthetic Sample
+2024-11-01,Telangana,Online Financial Fraud,191,7742319.66,Synthetic Sample
+2024-12-01,Telangana,Online Financial Fraud,152,1942697.32,Synthetic Sample
+2023-01-01,Telangana,UPI Fraud,146,3203979.23,Synthetic Sample
+2023-02-01,Telangana,UPI Fraud,157,3596489.08,Synthetic Sample
+2023-03-01,Telangana,UPI Fraud,130,4654293.3,Synthetic Sample
+2023-04-01,Telangana,UPI Fraud,152,6252929.31,Synthetic Sample
+2023-05-01,Telangana,UPI Fraud,166,6038801.98,Synthetic Sample
+2023-06-01,Telangana,UPI Fraud,136,7383023.06,Synthetic Sample
+2023-07-01,Telangana,UPI Fraud,128,4368265.12,Synthetic Sample
+2023-08-01,Telangana,UPI Fraud,127,5871111.95,Synthetic Sample
+2023-09-01,Telangana,UPI Fraud,134,3958673.76,Synthetic Sample
+2023-10-01,Telangana,UPI Fraud,125,6281903.27,Synthetic Sample
+2023-11-01,Telangana,UPI Fraud,138,5706439.2,Synthetic Sample
+2023-12-01,Telangana,UPI Fraud,162,8642154.72,Synthetic Sample
+2024-01-01,Telangana,UPI Fraud,160,3292848.91,Synthetic Sample
+2024-02-01,Telangana,UPI Fraud,155,4991222.92,Synthetic Sample
+2024-03-01,Telangana,UPI Fraud,145,7216610.35,Synthetic Sample
+2024-04-01,Telangana,UPI Fraud,188,6435585.53,Synthetic Sample
+2024-05-01,Telangana,UPI Fraud,209,9078719.02,Synthetic Sample
+2024-06-01,Telangana,UPI Fraud,184,6717316.37,Synthetic Sample
+2024-07-01,Telangana,UPI Fraud,145,7376273.47,Synthetic Sample
+2024-08-01,Telangana,UPI Fraud,148,6855092.08,Synthetic Sample
+2024-09-01,Telangana,UPI Fraud,156,3243097.54,Synthetic Sample
+2024-10-01,Telangana,UPI Fraud,205,2663979.93,Synthetic Sample
+2024-11-01,Telangana,UPI Fraud,221,6236005.9,Synthetic Sample
+2024-12-01,Telangana,UPI Fraud,235,11788905.85,Synthetic Sample
+2023-01-01,Telangana,Phishing,133,3421118.7,Synthetic Sample
+2023-02-01,Telangana,Phishing,193,7137630.81,Synthetic Sample
+2023-03-01,Telangana,Phishing,133,5037549.83,Synthetic Sample
+2023-04-01,Telangana,Phishing,140,4495194.34,Synthetic Sample
+2023-05-01,Telangana,Phishing,159,4486957.3,Synthetic Sample
+2023-06-01,Telangana,Phishing,143,2522187.35,Synthetic Sample
+2023-07-01,Telangana,Phishing,139,5759627.51,Synthetic Sample
+2023-08-01,Telangana,Phishing,100,5306063.08,Synthetic Sample
+2023-09-01,Telangana,Phishing,115,1869181.68,Synthetic Sample
+2023-10-01,Telangana,Phishing,134,6684529.73,Synthetic Sample
+2023-11-01,Telangana,Phishing,133,2751741.85,Synthetic Sample
+2023-12-01,Telangana,Phishing,132,4546941.82,Synthetic Sample
+2024-01-01,Telangana,Phishing,158,3658634.27,Synthetic Sample
+2024-02-01,Telangana,Phishing,186,6082967.74,Synthetic Sample
+2024-03-01,Telangana,Phishing,202,8091781.78,Synthetic Sample
+2024-04-01,Telangana,Phishing,145,2430165.08,Synthetic Sample
+2024-05-01,Telangana,Phishing,183,4515576.21,Synthetic Sample
+2024-06-01,Telangana,Phishing,173,8597851.62,Synthetic Sample
+2024-07-01,Telangana,Phishing,172,9345869.43,Synthetic Sample
+2024-08-01,Telangana,Phishing,141,7470033.74,Synthetic Sample
+2024-09-01,Telangana,Phishing,141,2527442.21,Synthetic Sample
+2024-10-01,Telangana,Phishing,194,6940277.24,Synthetic Sample
+2024-11-01,Telangana,Phishing,126,6094527.92,Synthetic Sample
+2024-12-01,Telangana,Phishing,175,6181292.13,Synthetic Sample
+2023-01-01,Telangana,Identity Theft,62,1419179.09,Synthetic Sample
+2023-02-01,Telangana,Identity Theft,67,3258419.43,Synthetic Sample
+2023-03-01,Telangana,Identity Theft,67,2921907.88,Synthetic Sample
+2023-04-01,Telangana,Identity Theft,77,2153217.48,Synthetic Sample
+2023-05-01,Telangana,Identity Theft,75,3351048.28,Synthetic Sample
+2023-06-01,Telangana,Identity Theft,68,1420722.75,Synthetic Sample
+2023-07-01,Telangana,Identity Theft,62,1065667.13,Synthetic Sample
+2023-08-01,Telangana,Identity Theft,63,1027971.8,Synthetic Sample
+2023-09-01,Telangana,Identity Theft,66,3194306.09,Synthetic Sample
+2023-10-01,Telangana,Identity Theft,62,1846572.1,Synthetic Sample
+2023-11-01,Telangana,Identity Theft,77,1736052.46,Synthetic Sample
+2023-12-01,Telangana,Identity Theft,88,4277450.31,Synthetic Sample
+2024-01-01,Telangana,Identity Theft,100,3482656.7,Synthetic Sample
+2024-02-01,Telangana,Identity Theft,105,2365256.2,Synthetic Sample
+2024-03-01,Telangana,Identity Theft,90,4717873.57,Synthetic Sample
+2024-04-01,Telangana,Identity Theft,95,4315510.34,Synthetic Sample
+2024-05-01,Telangana,Identity Theft,90,2978652.63,Synthetic Sample
+2024-06-01,Telangana,Identity Theft,86,3016228.51,Synthetic Sample
+2024-07-01,Telangana,Identity Theft,82,1448567.54,Synthetic Sample
+2024-08-01,Telangana,Identity Theft,81,4288685.76,Synthetic Sample
+2024-09-01,Telangana,Identity Theft,93,4927868.89,Synthetic Sample
+2024-10-01,Telangana,Identity Theft,87,3118072.32,Synthetic Sample
+2024-11-01,Telangana,Identity Theft,77,1762294.23,Synthetic Sample
+2024-12-01,Telangana,Identity Theft,108,1848419.18,Synthetic Sample
+2023-01-01,Telangana,Ransomware,67,1730336.55,Synthetic Sample
+2023-02-01,Telangana,Ransomware,74,2367674.97,Synthetic Sample
+2023-03-01,Telangana,Ransomware,75,2615332.64,Synthetic Sample
+2023-04-01,Telangana,Ransomware,76,4142757.54,Synthetic Sample
+2023-05-01,Telangana,Ransomware,75,3291707.19,Synthetic Sample
+2023-06-01,Telangana,Ransomware,55,1021554.39,Synthetic Sample
+2023-07-01,Telangana,Ransomware,70,1867575.07,Synthetic Sample
+2023-08-01,Telangana,Ransomware,59,1576678.13,Synthetic Sample
+2023-09-01,Telangana,Ransomware,61,2365365.04,Synthetic Sample
+2023-10-01,Telangana,Ransomware,68,3136589.86,Synthetic Sample
+2023-11-01,Telangana,Ransomware,86,4448150.7,Synthetic Sample
+2023-12-01,Telangana,Ransomware,69,2723953.5,Synthetic Sample
+2024-01-01,Telangana,Ransomware,85,4650761.86,Synthetic Sample
+2024-02-01,Telangana,Ransomware,87,1276178.08,Synthetic Sample
+2024-03-01,Telangana,Ransomware,103,1807474.12,Synthetic Sample
+2024-04-01,Telangana,Ransomware,90,3526934.49,Synthetic Sample
+2024-05-01,Telangana,Ransomware,94,4854127.6,Synthetic Sample
+2024-06-01,Telangana,Ransomware,77,3328382.41,Synthetic Sample
+2024-07-01,Telangana,Ransomware,95,3835901.07,Synthetic Sample
+2024-08-01,Telangana,Ransomware,68,2198420.34,Synthetic Sample
+2024-09-01,Telangana,Ransomware,86,2299355.05,Synthetic Sample
+2024-10-01,Telangana,Ransomware,86,3539591.84,Synthetic Sample
+2024-11-01,Telangana,Ransomware,94,1290705.62,Synthetic Sample
+2024-12-01,Telangana,Ransomware,81,4080534.62,Synthetic Sample
+2023-01-01,Telangana,Social Media Fraud,63,2543928.4,Synthetic Sample
+2023-02-01,Telangana,Social Media Fraud,77,4061290.37,Synthetic Sample
+2023-03-01,Telangana,Social Media Fraud,88,3850524.54,Synthetic Sample
+2023-04-01,Telangana,Social Media Fraud,72,2603391.41,Synthetic Sample
+2023-05-01,Telangana,Social Media Fraud,78,2642965.14,Synthetic Sample
+2023-06-01,Telangana,Social Media Fraud,70,2102095.97,Synthetic Sample
+2023-07-01,Telangana,Social Media Fraud,66,1763624.59,Synthetic Sample
+2023-08-01,Telangana,Social Media Fraud,62,1917173.59,Synthetic Sample
+2023-09-01,Telangana,Social Media Fraud,65,1036367.68,Synthetic Sample
+2023-10-01,Telangana,Social Media Fraud,73,2933670.18,Synthetic Sample
+2023-11-01,Telangana,Social Media Fraud,79,1015146.61,Synthetic Sample
+2023-12-01,Telangana,Social Media Fraud,67,1373890.17,Synthetic Sample
+2024-01-01,Telangana,Social Media Fraud,80,3920568.58,Synthetic Sample
+2024-02-01,Telangana,Social Media Fraud,79,3216683.59,Synthetic Sample
+2024-03-01,Telangana,Social Media Fraud,94,2240166.51,Synthetic Sample
+2024-04-01,Telangana,Social Media Fraud,90,2177225.37,Synthetic Sample
+2024-05-01,Telangana,Social Media Fraud,95,4858685.43,Synthetic Sample
+2024-06-01,Telangana,Social Media Fraud,92,3248464.66,Synthetic Sample
+2024-07-01,Telangana,Social Media Fraud,63,3337466.97,Synthetic Sample
+2024-08-01,Telangana,Social Media Fraud,60,1378175.88,Synthetic Sample
+2024-09-01,Telangana,Social Media Fraud,81,2088270.72,Synthetic Sample
+2024-10-01,Telangana,Social Media Fraud,96,2801863.09,Synthetic Sample
+2024-11-01,Telangana,Social Media Fraud,84,1091898.03,Synthetic Sample
+2024-12-01,Telangana,Social Media Fraud,91,4516296.09,Synthetic Sample
+2023-01-01,Telangana,Investment Scams,73,2269536.72,Synthetic Sample
+2023-02-01,Telangana,Investment Scams,76,3702820.94,Synthetic Sample
+2023-03-01,Telangana,Investment Scams,64,2266597.2,Synthetic Sample
+2023-04-01,Telangana,Investment Scams,79,3095591.89,Synthetic Sample
+2023-05-01,Telangana,Investment Scams,65,1462552.98,Synthetic Sample
+2023-06-01,Telangana,Investment Scams,65,3362229.23,Synthetic Sample
+2023-07-01,Telangana,Investment Scams,59,3189704.64,Synthetic Sample
+2023-08-01,Telangana,Investment Scams,55,2468438.0,Synthetic Sample
+2023-09-01,Telangana,Investment Scams,66,2155964.46,Synthetic Sample
+2023-10-01,Telangana,Investment Scams,56,1250464.87,Synthetic Sample
+2023-11-01,Telangana,Investment Scams,74,1808616.67,Synthetic Sample
+2023-12-01,Telangana,Investment Scams,80,2975707.13,Synthetic Sample
+2024-01-01,Telangana,Investment Scams,83,1777099.24,Synthetic Sample
+2024-02-01,Telangana,Investment Scams,85,4165383.06,Synthetic Sample
+2024-03-01,Telangana,Investment Scams,86,1059761.01,Synthetic Sample
+2024-04-01,Telangana,Investment Scams,81,3749730.24,Synthetic Sample
+2024-05-01,Telangana,Investment Scams,107,1920452.05,Synthetic Sample
+2024-06-01,Telangana,Investment Scams,86,1459874.01,Synthetic Sample
+2024-07-01,Telangana,Investment Scams,82,4505097.15,Synthetic Sample
+2024-08-01,Telangana,Investment Scams,72,1340671.25,Synthetic Sample
+2024-09-01,Telangana,Investment Scams,94,3632700.18,Synthetic Sample
+2024-10-01,Telangana,Investment Scams,78,4225674.12,Synthetic Sample
+2024-11-01,Telangana,Investment Scams,92,1649918.18,Synthetic Sample
+2024-12-01,Telangana,Investment Scams,102,2410992.62,Synthetic Sample
+2023-01-01,Telangana,Job-Related Fraud,66,2674880.34,Synthetic Sample
+2023-02-01,Telangana,Job-Related Fraud,58,2772328.04,Synthetic Sample
+2023-03-01,Telangana,Job-Related Fraud,78,2356403.55,Synthetic Sample
+2023-04-01,Telangana,Job-Related Fraud,68,2280240.22,Synthetic Sample
+2023-05-01,Telangana,Job-Related Fraud,79,3165176.84,Synthetic Sample
+2023-06-01,Telangana,Job-Related Fraud,64,3518409.09,Synthetic Sample
+2023-07-01,Telangana,Job-Related Fraud,66,1062175.01,Synthetic Sample
+2023-08-01,Telangana,Job-Related Fraud,69,3725762.32,Synthetic Sample
+2023-09-01,Telangana,Job-Related Fraud,75,2387398.66,Synthetic Sample
+2023-10-01,Telangana,Job-Related Fraud,73,1037404.73,Synthetic Sample
+2023-11-01,Telangana,Job-Related Fraud,77,2093901.11,Synthetic Sample
+2023-12-01,Telangana,Job-Related Fraud,85,4061398.88,Synthetic Sample
+2024-01-01,Telangana,Job-Related Fraud,77,2303581.12,Synthetic Sample
+2024-02-01,Telangana,Job-Related Fraud,99,4375730.06,Synthetic Sample
+2024-03-01,Telangana,Job-Related Fraud,90,2981166.32,Synthetic Sample
+2024-04-01,Telangana,Job-Related Fraud,91,1655114.73,Synthetic Sample
+2024-05-01,Telangana,Job-Related Fraud,92,1484152.74,Synthetic Sample
+2024-06-01,Telangana,Job-Related Fraud,84,2936230.13,Synthetic Sample
+2024-07-01,Telangana,Job-Related Fraud,74,1056032.2,Synthetic Sample
+2024-08-01,Telangana,Job-Related Fraud,81,2491690.93,Synthetic Sample
+2024-09-01,Telangana,Job-Related Fraud,79,1066345.88,Synthetic Sample
+2024-10-01,Telangana,Job-Related Fraud,81,3838952.45,Synthetic Sample
+2024-11-01,Telangana,Job-Related Fraud,89,1630047.51,Synthetic Sample
+2024-12-01,Telangana,Job-Related Fraud,73,3459788.15,Synthetic Sample
+2023-01-01,Uttar Pradesh,Online Financial Fraud,109,5147589.83,Synthetic Sample
+2023-02-01,Uttar Pradesh,Online Financial Fraud,140,4054778.74,Synthetic Sample
+2023-03-01,Uttar Pradesh,Online Financial Fraud,144,3322142.53,Synthetic Sample
+2023-04-01,Uttar Pradesh,Online Financial Fraud,127,4277319.36,Synthetic Sample
+2023-05-01,Uttar Pradesh,Online Financial Fraud,124,3965671.83,Synthetic Sample
+2023-06-01,Uttar Pradesh,Online Financial Fraud,86,1842561.72,Synthetic Sample
+2023-07-01,Uttar Pradesh,Online Financial Fraud,108,4785923.32,Synthetic Sample
+2023-08-01,Uttar Pradesh,Online Financial Fraud,121,1899366.17,Synthetic Sample
+2023-09-01,Uttar Pradesh,Online Financial Fraud,107,2090769.3,Synthetic Sample
+2023-10-01,Uttar Pradesh,Online Financial Fraud,131,3816787.81,Synthetic Sample
+2023-11-01,Uttar Pradesh,Online Financial Fraud,139,2488111.69,Synthetic Sample
+2023-12-01,Uttar Pradesh,Online Financial Fraud,127,3974511.84,Synthetic Sample
+2024-01-01,Uttar Pradesh,Online Financial Fraud,149,7394664.46,Synthetic Sample
+2024-02-01,Uttar Pradesh,Online Financial Fraud,183,9064527.15,Synthetic Sample
+2024-03-01,Uttar Pradesh,Online Financial Fraud,134,2880237.62,Synthetic Sample
+2024-04-01,Uttar Pradesh,Online Financial Fraud,154,3762311.48,Synthetic Sample
+2024-05-01,Uttar Pradesh,Online Financial Fraud,129,4689935.35,Synthetic Sample
+2024-06-01,Uttar Pradesh,Online Financial Fraud,136,6477342.42,Synthetic Sample
+2024-07-01,Uttar Pradesh,Online Financial Fraud,176,2313140.53,Synthetic Sample
+2024-08-01,Uttar Pradesh,Online Financial Fraud,134,5074179.8,Synthetic Sample
+2024-09-01,Uttar Pradesh,Online Financial Fraud,108,2504297.54,Synthetic Sample
+2024-10-01,Uttar Pradesh,Online Financial Fraud,128,5707538.39,Synthetic Sample
+2024-11-01,Uttar Pradesh,Online Financial Fraud,125,4516573.99,Synthetic Sample
+2024-12-01,Uttar Pradesh,Online Financial Fraud,171,4042433.29,Synthetic Sample
+2023-01-01,Uttar Pradesh,UPI Fraud,118,3013039.56,Synthetic Sample
+2023-02-01,Uttar Pradesh,UPI Fraud,133,5465774.98,Synthetic Sample
+2023-03-01,Uttar Pradesh,UPI Fraud,135,1626196.63,Synthetic Sample
+2023-04-01,Uttar Pradesh,UPI Fraud,105,5298719.41,Synthetic Sample
+2023-05-01,Uttar Pradesh,UPI Fraud,130,2521258.37,Synthetic Sample
+2023-06-01,Uttar Pradesh,UPI Fraud,118,3800556.44,Synthetic Sample
+2023-07-01,Uttar Pradesh,UPI Fraud,129,6737451.16,Synthetic Sample
+2023-08-01,Uttar Pradesh,UPI Fraud,122,2592825.23,Synthetic Sample
+2023-09-01,Uttar Pradesh,UPI Fraud,139,2836422.87,Synthetic Sample
+2023-10-01,Uttar Pradesh,UPI Fraud,104,2205420.72,Synthetic Sample
+2023-11-01,Uttar Pradesh,UPI Fraud,109,2278139.44,Synthetic Sample
+2023-12-01,Uttar Pradesh,UPI Fraud,128,2505465.2,Synthetic Sample
+2024-01-01,Uttar Pradesh,UPI Fraud,145,7103857.56,Synthetic Sample
+2024-02-01,Uttar Pradesh,UPI Fraud,143,3934305.16,Synthetic Sample
+2024-03-01,Uttar Pradesh,UPI Fraud,144,3940832.71,Synthetic Sample
+2024-04-01,Uttar Pradesh,UPI Fraud,167,6387893.27,Synthetic Sample
+2024-05-01,Uttar Pradesh,UPI Fraud,149,7479757.46,Synthetic Sample
+2024-06-01,Uttar Pradesh,UPI Fraud,139,2264690.23,Synthetic Sample
+2024-07-01,Uttar Pradesh,UPI Fraud,121,2052043.46,Synthetic Sample
+2024-08-01,Uttar Pradesh,UPI Fraud,103,1776200.54,Synthetic Sample
+2024-09-01,Uttar Pradesh,UPI Fraud,163,7242689.05,Synthetic Sample
+2024-10-01,Uttar Pradesh,UPI Fraud,168,5816261.25,Synthetic Sample
+2024-11-01,Uttar Pradesh,UPI Fraud,170,2362920.0,Synthetic Sample
+2024-12-01,Uttar Pradesh,UPI Fraud,178,4615411.26,Synthetic Sample
+2023-01-01,Uttar Pradesh,Phishing,105,3864527.23,Synthetic Sample
+2023-02-01,Uttar Pradesh,Phishing,129,2492882.6,Synthetic Sample
+2023-03-01,Uttar Pradesh,Phishing,108,3611682.06,Synthetic Sample
+2023-04-01,Uttar Pradesh,Phishing,128,3723977.74,Synthetic Sample
+2023-05-01,Uttar Pradesh,Phishing,112,1960701.37,Synthetic Sample
+2023-06-01,Uttar Pradesh,Phishing,128,2599418.61,Synthetic Sample
+2023-07-01,Uttar Pradesh,Phishing,136,6697213.66,Synthetic Sample
+2023-08-01,Uttar Pradesh,Phishing,99,2714870.07,Synthetic Sample
+2023-09-01,Uttar Pradesh,Phishing,105,3208308.3,Synthetic Sample
+2023-10-01,Uttar Pradesh,Phishing,118,6118427.89,Synthetic Sample
+2023-11-01,Uttar Pradesh,Phishing,98,2825747.2,Synthetic Sample
+2023-12-01,Uttar Pradesh,Phishing,110,3453449.95,Synthetic Sample
+2024-01-01,Uttar Pradesh,Phishing,173,5511463.44,Synthetic Sample
+2024-02-01,Uttar Pradesh,Phishing,161,5770104.44,Synthetic Sample
+2024-03-01,Uttar Pradesh,Phishing,149,4003097.27,Synthetic Sample
+2024-04-01,Uttar Pradesh,Phishing,161,2587191.12,Synthetic Sample
+2024-05-01,Uttar Pradesh,Phishing,149,6420990.13,Synthetic Sample
+2024-06-01,Uttar Pradesh,Phishing,153,3247451.9,Synthetic Sample
+2024-07-01,Uttar Pradesh,Phishing,137,6094883.44,Synthetic Sample
+2024-08-01,Uttar Pradesh,Phishing,139,6609723.12,Synthetic Sample
+2024-09-01,Uttar Pradesh,Phishing,152,5728570.64,Synthetic Sample
+2024-10-01,Uttar Pradesh,Phishing,156,2224679.74,Synthetic Sample
+2024-11-01,Uttar Pradesh,Phishing,182,5255585.53,Synthetic Sample
+2024-12-01,Uttar Pradesh,Phishing,175,6456805.87,Synthetic Sample
+2023-01-01,Uttar Pradesh,Identity Theft,57,778466.44,Synthetic Sample
+2023-02-01,Uttar Pradesh,Identity Theft,72,2606020.17,Synthetic Sample
+2023-03-01,Uttar Pradesh,Identity Theft,61,2682095.48,Synthetic Sample
+2023-04-01,Uttar Pradesh,Identity Theft,47,1567259.73,Synthetic Sample
+2023-05-01,Uttar Pradesh,Identity Theft,68,832003.37,Synthetic Sample
+2023-06-01,Uttar Pradesh,Identity Theft,62,1625689.03,Synthetic Sample
+2023-07-01,Uttar Pradesh,Identity Theft,57,1598371.5,Synthetic Sample
+2023-08-01,Uttar Pradesh,Identity Theft,62,1464731.21,Synthetic Sample
+2023-09-01,Uttar Pradesh,Identity Theft,53,2402015.11,Synthetic Sample
+2023-10-01,Uttar Pradesh,Identity Theft,43,1507966.17,Synthetic Sample
+2023-11-01,Uttar Pradesh,Identity Theft,69,3686941.6,Synthetic Sample
+2023-12-01,Uttar Pradesh,Identity Theft,62,1244166.37,Synthetic Sample
+2024-01-01,Uttar Pradesh,Identity Theft,65,3234422.05,Synthetic Sample
+2024-02-01,Uttar Pradesh,Identity Theft,58,2718541.48,Synthetic Sample
+2024-03-01,Uttar Pradesh,Identity Theft,88,3191661.9,Synthetic Sample
+2024-04-01,Uttar Pradesh,Identity Theft,57,2172275.22,Synthetic Sample
+2024-05-01,Uttar Pradesh,Identity Theft,91,2539748.83,Synthetic Sample
+2024-06-01,Uttar Pradesh,Identity Theft,73,1247654.72,Synthetic Sample
+2024-07-01,Uttar Pradesh,Identity Theft,80,3841745.99,Synthetic Sample
+2024-08-01,Uttar Pradesh,Identity Theft,74,1854680.84,Synthetic Sample
+2024-09-01,Uttar Pradesh,Identity Theft,86,1120642.37,Synthetic Sample
+2024-10-01,Uttar Pradesh,Identity Theft,76,2427292.24,Synthetic Sample
+2024-11-01,Uttar Pradesh,Identity Theft,89,1693300.04,Synthetic Sample
+2024-12-01,Uttar Pradesh,Identity Theft,78,2199565.86,Synthetic Sample
+2023-01-01,Uttar Pradesh,Ransomware,46,631307.93,Synthetic Sample
+2023-02-01,Uttar Pradesh,Ransomware,67,2308604.83,Synthetic Sample
+2023-03-01,Uttar Pradesh,Ransomware,51,918194.67,Synthetic Sample
+2023-04-01,Uttar Pradesh,Ransomware,69,1849066.58,Synthetic Sample
+2023-05-01,Uttar Pradesh,Ransomware,54,2847676.57,Synthetic Sample
+2023-06-01,Uttar Pradesh,Ransomware,62,2900712.96,Synthetic Sample
+2023-07-01,Uttar Pradesh,Ransomware,70,1083013.19,Synthetic Sample
+2023-08-01,Uttar Pradesh,Ransomware,60,2968235.44,Synthetic Sample
+2023-09-01,Uttar Pradesh,Ransomware,55,1674646.78,Synthetic Sample
+2023-10-01,Uttar Pradesh,Ransomware,61,826162.78,Synthetic Sample
+2023-11-01,Uttar Pradesh,Ransomware,59,3228618.58,Synthetic Sample
+2023-12-01,Uttar Pradesh,Ransomware,87,1195133.52,Synthetic Sample
+2024-01-01,Uttar Pradesh,Ransomware,67,1673384.58,Synthetic Sample
+2024-02-01,Uttar Pradesh,Ransomware,77,1073374.92,Synthetic Sample
+2024-03-01,Uttar Pradesh,Ransomware,86,4128985.3,Synthetic Sample
+2024-04-01,Uttar Pradesh,Ransomware,84,4022964.08,Synthetic Sample
+2024-05-01,Uttar Pradesh,Ransomware,83,2905051.51,Synthetic Sample
+2024-06-01,Uttar Pradesh,Ransomware,71,2584419.09,Synthetic Sample
+2024-07-01,Uttar Pradesh,Ransomware,70,2179498.33,Synthetic Sample
+2024-08-01,Uttar Pradesh,Ransomware,78,4185195.29,Synthetic Sample
+2024-09-01,Uttar Pradesh,Ransomware,77,1550982.52,Synthetic Sample
+2024-10-01,Uttar Pradesh,Ransomware,76,4063571.6,Synthetic Sample
+2024-11-01,Uttar Pradesh,Ransomware,90,4436462.77,Synthetic Sample
+2024-12-01,Uttar Pradesh,Ransomware,93,4435246.7,Synthetic Sample
+2023-01-01,Uttar Pradesh,Social Media Fraud,62,2989184.31,Synthetic Sample
+2023-02-01,Uttar Pradesh,Social Media Fraud,49,855452.59,Synthetic Sample
+2023-03-01,Uttar Pradesh,Social Media Fraud,65,2305163.56,Synthetic Sample
+2023-04-01,Uttar Pradesh,Social Media Fraud,64,3241832.18,Synthetic Sample
+2023-05-01,Uttar Pradesh,Social Media Fraud,73,3088487.5,Synthetic Sample
+2023-06-01,Uttar Pradesh,Social Media Fraud,39,1233389.27,Synthetic Sample
+2023-07-01,Uttar Pradesh,Social Media Fraud,56,1542730.46,Synthetic Sample
+2023-08-01,Uttar Pradesh,Social Media Fraud,57,903985.18,Synthetic Sample
+2023-09-01,Uttar Pradesh,Social Media Fraud,49,2231185.76,Synthetic Sample
+2023-10-01,Uttar Pradesh,Social Media Fraud,52,2705010.52,Synthetic Sample
+2023-11-01,Uttar Pradesh,Social Media Fraud,74,999929.98,Synthetic Sample
+2023-12-01,Uttar Pradesh,Social Media Fraud,72,1501218.08,Synthetic Sample
+2024-01-01,Uttar Pradesh,Social Media Fraud,90,1926385.36,Synthetic Sample
+2024-02-01,Uttar Pradesh,Social Media Fraud,76,3971426.21,Synthetic Sample
+2024-03-01,Uttar Pradesh,Social Media Fraud,67,1484954.41,Synthetic Sample
+2024-04-01,Uttar Pradesh,Social Media Fraud,78,1451180.55,Synthetic Sample
+2024-05-01,Uttar Pradesh,Social Media Fraud,74,1508885.34,Synthetic Sample
+2024-06-01,Uttar Pradesh,Social Media Fraud,82,4201294.46,Synthetic Sample
+2024-07-01,Uttar Pradesh,Social Media Fraud,78,3035568.97,Synthetic Sample
+2024-08-01,Uttar Pradesh,Social Media Fraud,75,3481882.18,Synthetic Sample
+2024-09-01,Uttar Pradesh,Social Media Fraud,89,4375051.65,Synthetic Sample
+2024-10-01,Uttar Pradesh,Social Media Fraud,84,2264617.6,Synthetic Sample
+2024-11-01,Uttar Pradesh,Social Media Fraud,70,1520046.16,Synthetic Sample
+2024-12-01,Uttar Pradesh,Social Media Fraud,94,4950493.74,Synthetic Sample
+2023-01-01,Uttar Pradesh,Investment Scams,57,2573165.15,Synthetic Sample
+2023-02-01,Uttar Pradesh,Investment Scams,59,1171785.85,Synthetic Sample
+2023-03-01,Uttar Pradesh,Investment Scams,73,2926369.33,Synthetic Sample
+2023-04-01,Uttar Pradesh,Investment Scams,56,1718901.47,Synthetic Sample
+2023-05-01,Uttar Pradesh,Investment Scams,69,2969897.41,Synthetic Sample
+2023-06-01,Uttar Pradesh,Investment Scams,65,3397991.79,Synthetic Sample
+2023-07-01,Uttar Pradesh,Investment Scams,51,847336.01,Synthetic Sample
+2023-08-01,Uttar Pradesh,Investment Scams,45,1545328.47,Synthetic Sample
+2023-09-01,Uttar Pradesh,Investment Scams,56,1723495.31,Synthetic Sample
+2023-10-01,Uttar Pradesh,Investment Scams,38,1250582.52,Synthetic Sample
+2023-11-01,Uttar Pradesh,Investment Scams,71,2139651.79,Synthetic Sample
+2023-12-01,Uttar Pradesh,Investment Scams,71,2662296.59,Synthetic Sample
+2024-01-01,Uttar Pradesh,Investment Scams,86,3389878.01,Synthetic Sample
+2024-02-01,Uttar Pradesh,Investment Scams,81,4390171.27,Synthetic Sample
+2024-03-01,Uttar Pradesh,Investment Scams,95,4803245.69,Synthetic Sample
+2024-04-01,Uttar Pradesh,Investment Scams,75,1094566.89,Synthetic Sample
+2024-05-01,Uttar Pradesh,Investment Scams,84,3349239.63,Synthetic Sample
+2024-06-01,Uttar Pradesh,Investment Scams,72,2189613.9,Synthetic Sample
+2024-07-01,Uttar Pradesh,Investment Scams,72,3514885.0,Synthetic Sample
+2024-08-01,Uttar Pradesh,Investment Scams,71,1913447.61,Synthetic Sample
+2024-09-01,Uttar Pradesh,Investment Scams,73,2984950.3,Synthetic Sample
+2024-10-01,Uttar Pradesh,Investment Scams,66,1844649.17,Synthetic Sample
+2024-11-01,Uttar Pradesh,Investment Scams,82,3847545.56,Synthetic Sample
+2024-12-01,Uttar Pradesh,Investment Scams,84,3668502.01,Synthetic Sample
+2023-01-01,Uttar Pradesh,Job-Related Fraud,47,999515.68,Synthetic Sample
+2023-02-01,Uttar Pradesh,Job-Related Fraud,47,829064.6,Synthetic Sample
+2023-03-01,Uttar Pradesh,Job-Related Fraud,71,2765696.67,Synthetic Sample
+2023-04-01,Uttar Pradesh,Job-Related Fraud,46,2321692.64,Synthetic Sample
+2023-05-01,Uttar Pradesh,Job-Related Fraud,61,1022429.73,Synthetic Sample
+2023-06-01,Uttar Pradesh,Job-Related Fraud,49,913369.45,Synthetic Sample
+2023-07-01,Uttar Pradesh,Job-Related Fraud,69,1692374.49,Synthetic Sample
+2023-08-01,Uttar Pradesh,Job-Related Fraud,60,2997689.96,Synthetic Sample
+2023-09-01,Uttar Pradesh,Job-Related Fraud,58,2462144.94,Synthetic Sample
+2023-10-01,Uttar Pradesh,Job-Related Fraud,53,1451158.72,Synthetic Sample
+2023-11-01,Uttar Pradesh,Job-Related Fraud,52,953644.43,Synthetic Sample
+2023-12-01,Uttar Pradesh,Job-Related Fraud,69,1742824.62,Synthetic Sample
+2024-01-01,Uttar Pradesh,Job-Related Fraud,73,2603202.39,Synthetic Sample
+2024-02-01,Uttar Pradesh,Job-Related Fraud,68,1020480.09,Synthetic Sample
+2024-03-01,Uttar Pradesh,Job-Related Fraud,70,3194455.7,Synthetic Sample
+2024-04-01,Uttar Pradesh,Job-Related Fraud,70,3293370.02,Synthetic Sample
+2024-05-01,Uttar Pradesh,Job-Related Fraud,68,3215308.91,Synthetic Sample
+2024-06-01,Uttar Pradesh,Job-Related Fraud,70,1926039.79,Synthetic Sample
+2024-07-01,Uttar Pradesh,Job-Related Fraud,75,2407637.64,Synthetic Sample
+2024-08-01,Uttar Pradesh,Job-Related Fraud,75,1676989.95,Synthetic Sample
+2024-09-01,Uttar Pradesh,Job-Related Fraud,70,1784678.78,Synthetic Sample
+2024-10-01,Uttar Pradesh,Job-Related Fraud,74,1304493.03,Synthetic Sample
+2024-11-01,Uttar Pradesh,Job-Related Fraud,83,2077280.76,Synthetic Sample
+2024-12-01,Uttar Pradesh,Job-Related Fraud,64,1417464.47,Synthetic Sample
+2023-01-01,Delhi,Online Financial Fraud,97,5043043.96,Synthetic Sample
+2023-02-01,Delhi,Online Financial Fraud,117,4638925.07,Synthetic Sample
+2023-03-01,Delhi,Online Financial Fraud,81,4450923.63,Synthetic Sample
+2023-04-01,Delhi,Online Financial Fraud,71,3568496.71,Synthetic Sample
+2023-05-01,Delhi,Online Financial Fraud,102,4695306.23,Synthetic Sample
+2023-06-01,Delhi,Online Financial Fraud,114,1765816.91,Synthetic Sample
+2023-07-01,Delhi,Online Financial Fraud,95,3089364.59,Synthetic Sample
+2023-08-01,Delhi,Online Financial Fraud,101,2981174.85,Synthetic Sample
+2023-09-01,Delhi,Online Financial Fraud,98,3502813.63,Synthetic Sample
+2023-10-01,Delhi,Online Financial Fraud,85,1417141.71,Synthetic Sample
+2023-11-01,Delhi,Online Financial Fraud,93,4287226.91,Synthetic Sample
+2023-12-01,Delhi,Online Financial Fraud,91,4984747.15,Synthetic Sample
+2024-01-01,Delhi,Online Financial Fraud,146,7338785.97,Synthetic Sample
+2024-02-01,Delhi,Online Financial Fraud,144,4215088.84,Synthetic Sample
+2024-03-01,Delhi,Online Financial Fraud,134,5101497.13,Synthetic Sample
+2024-04-01,Delhi,Online Financial Fraud,132,3540181.67,Synthetic Sample
+2024-05-01,Delhi,Online Financial Fraud,120,2968906.09,Synthetic Sample
+2024-06-01,Delhi,Online Financial Fraud,134,2732659.02,Synthetic Sample
+2024-07-01,Delhi,Online Financial Fraud,112,5915797.61,Synthetic Sample
+2024-08-01,Delhi,Online Financial Fraud,113,5408993.41,Synthetic Sample
+2024-09-01,Delhi,Online Financial Fraud,109,2207534.48,Synthetic Sample
+2024-10-01,Delhi,Online Financial Fraud,134,6286676.02,Synthetic Sample
+2024-11-01,Delhi,Online Financial Fraud,128,6562721.65,Synthetic Sample
+2024-12-01,Delhi,Online Financial Fraud,143,5883230.27,Synthetic Sample
+2023-01-01,Delhi,UPI Fraud,82,1813514.03,Synthetic Sample
+2023-02-01,Delhi,UPI Fraud,94,5026585.34,Synthetic Sample
+2023-03-01,Delhi,UPI Fraud,107,3262232.39,Synthetic Sample
+2023-04-01,Delhi,UPI Fraud,86,1967722.51,Synthetic Sample
+2023-05-01,Delhi,UPI Fraud,102,4609331.22,Synthetic Sample
+2023-06-01,Delhi,UPI Fraud,101,4838951.31,Synthetic Sample
+2023-07-01,Delhi,UPI Fraud,82,999182.17,Synthetic Sample
+2023-08-01,Delhi,UPI Fraud,106,5803006.49,Synthetic Sample
+2023-09-01,Delhi,UPI Fraud,99,2073447.8,Synthetic Sample
+2023-10-01,Delhi,UPI Fraud,97,4542262.81,Synthetic Sample
+2023-11-01,Delhi,UPI Fraud,96,2783528.65,Synthetic Sample
+2023-12-01,Delhi,UPI Fraud,92,2573824.93,Synthetic Sample
+2024-01-01,Delhi,UPI Fraud,137,2795665.92,Synthetic Sample
+2024-02-01,Delhi,UPI Fraud,124,4044251.84,Synthetic Sample
+2024-03-01,Delhi,UPI Fraud,113,4476704.5,Synthetic Sample
+2024-04-01,Delhi,UPI Fraud,124,6729287.6,Synthetic Sample
+2024-05-01,Delhi,UPI Fraud,140,4108193.51,Synthetic Sample
+2024-06-01,Delhi,UPI Fraud,131,2957017.18,Synthetic Sample
+2024-07-01,Delhi,UPI Fraud,106,4711344.36,Synthetic Sample
+2024-08-01,Delhi,UPI Fraud,135,4338083.31,Synthetic Sample
+2024-09-01,Delhi,UPI Fraud,98,1957171.4,Synthetic Sample
+2024-10-01,Delhi,UPI Fraud,142,3471257.79,Synthetic Sample
+2024-11-01,Delhi,UPI Fraud,134,6837619.38,Synthetic Sample
+2024-12-01,Delhi,UPI Fraud,135,3164309.22,Synthetic Sample
+2023-01-01,Delhi,Phishing,92,2111705.35,Synthetic Sample
+2023-02-01,Delhi,Phishing,102,5363499.64,Synthetic Sample
+2023-03-01,Delhi,Phishing,112,2426104.51,Synthetic Sample
+2023-04-01,Delhi,Phishing,84,2449893.43,Synthetic Sample
+2023-05-01,Delhi,Phishing,95,1801531.31,Synthetic Sample
+2023-06-01,Delhi,Phishing,101,4612157.61,Synthetic Sample
+2023-07-01,Delhi,Phishing,111,5710729.15,Synthetic Sample
+2023-08-01,Delhi,Phishing,107,5187399.85,Synthetic Sample
+2023-09-01,Delhi,Phishing,113,1601554.37,Synthetic Sample
+2023-10-01,Delhi,Phishing,111,2791584.49,Synthetic Sample
+2023-11-01,Delhi,Phishing,95,4244464.72,Synthetic Sample
+2023-12-01,Delhi,Phishing,114,5195669.61,Synthetic Sample
+2024-01-01,Delhi,Phishing,140,6064817.29,Synthetic Sample
+2024-02-01,Delhi,Phishing,146,7255785.36,Synthetic Sample
+2024-03-01,Delhi,Phishing,132,5811319.79,Synthetic Sample
+2024-04-01,Delhi,Phishing,144,6367992.92,Synthetic Sample
+2024-05-01,Delhi,Phishing,126,2150478.26,Synthetic Sample
+2024-06-01,Delhi,Phishing,105,3530480.34,Synthetic Sample
+2024-07-01,Delhi,Phishing,120,4446444.84,Synthetic Sample
+2024-08-01,Delhi,Phishing,116,5317014.21,Synthetic Sample
+2024-09-01,Delhi,Phishing,111,2509618.68,Synthetic Sample
+2024-10-01,Delhi,Phishing,130,5349862.66,Synthetic Sample
+2024-11-01,Delhi,Phishing,127,2553563.61,Synthetic Sample
+2024-12-01,Delhi,Phishing,148,7889425.68,Synthetic Sample
+2023-01-01,Delhi,Identity Theft,52,2676334.95,Synthetic Sample
+2023-02-01,Delhi,Identity Theft,65,1763981.63,Synthetic Sample
+2023-03-01,Delhi,Identity Theft,52,1683713.6,Synthetic Sample
+2023-04-01,Delhi,Identity Theft,61,978057.92,Synthetic Sample
+2023-05-01,Delhi,Identity Theft,54,2681001.66,Synthetic Sample
+2023-06-01,Delhi,Identity Theft,52,2385504.81,Synthetic Sample
+2023-07-01,Delhi,Identity Theft,48,2598675.71,Synthetic Sample
+2023-08-01,Delhi,Identity Theft,48,1197925.22,Synthetic Sample
+2023-09-01,Delhi,Identity Theft,46,1218302.24,Synthetic Sample
+2023-10-01,Delhi,Identity Theft,55,2217307.02,Synthetic Sample
+2023-11-01,Delhi,Identity Theft,48,626466.54,Synthetic Sample
+2023-12-01,Delhi,Identity Theft,47,2002785.9,Synthetic Sample
+2024-01-01,Delhi,Identity Theft,58,1932039.07,Synthetic Sample
+2024-02-01,Delhi,Identity Theft,61,1645527.64,Synthetic Sample
+2024-03-01,Delhi,Identity Theft,63,839688.7,Synthetic Sample
+2024-04-01,Delhi,Identity Theft,67,3526972.22,Synthetic Sample
+2024-05-01,Delhi,Identity Theft,62,2742715.53,Synthetic Sample
+2024-06-01,Delhi,Identity Theft,63,3103643.33,Synthetic Sample
+2024-07-01,Delhi,Identity Theft,57,1213231.66,Synthetic Sample
+2024-08-01,Delhi,Identity Theft,62,2821533.67,Synthetic Sample
+2024-09-01,Delhi,Identity Theft,76,1666078.93,Synthetic Sample
+2024-10-01,Delhi,Identity Theft,63,3352617.93,Synthetic Sample
+2024-11-01,Delhi,Identity Theft,61,2399074.81,Synthetic Sample
+2024-12-01,Delhi,Identity Theft,51,1777827.13,Synthetic Sample
+2023-01-01,Delhi,Ransomware,58,1817133.41,Synthetic Sample
+2023-02-01,Delhi,Ransomware,52,1074632.2,Synthetic Sample
+2023-03-01,Delhi,Ransomware,52,2439078.3,Synthetic Sample
+2023-04-01,Delhi,Ransomware,39,1438327.79,Synthetic Sample
+2023-05-01,Delhi,Ransomware,52,2798166.21,Synthetic Sample
+2023-06-01,Delhi,Ransomware,51,2633721.23,Synthetic Sample
+2023-07-01,Delhi,Ransomware,45,867275.66,Synthetic Sample
+2023-08-01,Delhi,Ransomware,40,634802.39,Synthetic Sample
+2023-09-01,Delhi,Ransomware,39,587577.7,Synthetic Sample
+2023-10-01,Delhi,Ransomware,61,926253.3,Synthetic Sample
+2023-11-01,Delhi,Ransomware,53,2521313.22,Synthetic Sample
+2023-12-01,Delhi,Ransomware,53,2400896.81,Synthetic Sample
+2024-01-01,Delhi,Ransomware,62,3095878.74,Synthetic Sample
+2024-02-01,Delhi,Ransomware,65,2239339.63,Synthetic Sample
+2024-03-01,Delhi,Ransomware,56,1749321.75,Synthetic Sample
+2024-04-01,Delhi,Ransomware,75,2408179.16,Synthetic Sample
+2024-05-01,Delhi,Ransomware,65,3006417.98,Synthetic Sample
+2024-06-01,Delhi,Ransomware,65,1209120.67,Synthetic Sample
+2024-07-01,Delhi,Ransomware,72,3471049.19,Synthetic Sample
+2024-08-01,Delhi,Ransomware,50,2075007.22,Synthetic Sample
+2024-09-01,Delhi,Ransomware,54,828523.12,Synthetic Sample
+2024-10-01,Delhi,Ransomware,64,1614695.36,Synthetic Sample
+2024-11-01,Delhi,Ransomware,72,2996838.9,Synthetic Sample
+2024-12-01,Delhi,Ransomware,65,1604578.69,Synthetic Sample
+2023-01-01,Delhi,Social Media Fraud,44,1076366.14,Synthetic Sample
+2023-02-01,Delhi,Social Media Fraud,55,2130703.7,Synthetic Sample
+2023-03-01,Delhi,Social Media Fraud,67,2600437.09,Synthetic Sample
+2023-04-01,Delhi,Social Media Fraud,54,2258400.97,Synthetic Sample
+2023-05-01,Delhi,Social Media Fraud,47,1943510.6,Synthetic Sample
+2023-06-01,Delhi,Social Media Fraud,44,1373419.09,Synthetic Sample
+2023-07-01,Delhi,Social Media Fraud,48,754972.5,Synthetic Sample
+2023-08-01,Delhi,Social Media Fraud,52,1609992.44,Synthetic Sample
+2023-09-01,Delhi,Social Media Fraud,63,1398201.17,Synthetic Sample
+2023-10-01,Delhi,Social Media Fraud,47,1667058.34,Synthetic Sample
+2023-11-01,Delhi,Social Media Fraud,53,1712955.09,Synthetic Sample
+2023-12-01,Delhi,Social Media Fraud,69,2666707.43,Synthetic Sample
+2024-01-01,Delhi,Social Media Fraud,64,2121468.22,Synthetic Sample
+2024-02-01,Delhi,Social Media Fraud,67,2538353.25,Synthetic Sample
+2024-03-01,Delhi,Social Media Fraud,80,1207165.15,Synthetic Sample
+2024-04-01,Delhi,Social Media Fraud,69,2256882.25,Synthetic Sample
+2024-05-01,Delhi,Social Media Fraud,59,1960026.19,Synthetic Sample
+2024-06-01,Delhi,Social Media Fraud,73,3896345.76,Synthetic Sample
+2024-07-01,Delhi,Social Media Fraud,49,969123.49,Synthetic Sample
+2024-08-01,Delhi,Social Media Fraud,66,1062142.23,Synthetic Sample
+2024-09-01,Delhi,Social Media Fraud,59,1803846.14,Synthetic Sample
+2024-10-01,Delhi,Social Media Fraud,59,2568804.37,Synthetic Sample
+2024-11-01,Delhi,Social Media Fraud,63,2300083.69,Synthetic Sample
+2024-12-01,Delhi,Social Media Fraud,69,3620173.34,Synthetic Sample
+2023-01-01,Delhi,Investment Scams,45,1752546.89,Synthetic Sample
+2023-02-01,Delhi,Investment Scams,53,2098118.26,Synthetic Sample
+2023-03-01,Delhi,Investment Scams,50,2233232.56,Synthetic Sample
+2023-04-01,Delhi,Investment Scams,41,2088911.04,Synthetic Sample
+2023-05-01,Delhi,Investment Scams,52,2314624.28,Synthetic Sample
+2023-06-01,Delhi,Investment Scams,56,3077179.3,Synthetic Sample
+2023-07-01,Delhi,Investment Scams,37,900445.83,Synthetic Sample
+2023-08-01,Delhi,Investment Scams,47,1095262.96,Synthetic Sample
+2023-09-01,Delhi,Investment Scams,45,2462466.08,Synthetic Sample
+2023-10-01,Delhi,Investment Scams,55,1905818.69,Synthetic Sample
+2023-11-01,Delhi,Investment Scams,51,2497915.4,Synthetic Sample
+2023-12-01,Delhi,Investment Scams,62,1287492.43,Synthetic Sample
+2024-01-01,Delhi,Investment Scams,67,3203403.55,Synthetic Sample
+2024-02-01,Delhi,Investment Scams,71,2194737.01,Synthetic Sample
+2024-03-01,Delhi,Investment Scams,80,4348560.64,Synthetic Sample
+2024-04-01,Delhi,Investment Scams,66,3057996.4,Synthetic Sample
+2024-05-01,Delhi,Investment Scams,67,1728369.06,Synthetic Sample
+2024-06-01,Delhi,Investment Scams,67,2419599.62,Synthetic Sample
+2024-07-01,Delhi,Investment Scams,62,2441362.97,Synthetic Sample
+2024-08-01,Delhi,Investment Scams,57,2520225.86,Synthetic Sample
+2024-09-01,Delhi,Investment Scams,53,1389612.88,Synthetic Sample
+2024-10-01,Delhi,Investment Scams,61,1226992.13,Synthetic Sample
+2024-11-01,Delhi,Investment Scams,54,1684267.59,Synthetic Sample
+2024-12-01,Delhi,Investment Scams,53,2366538.37,Synthetic Sample
+2023-01-01,Delhi,Job-Related Fraud,41,529298.05,Synthetic Sample
+2023-02-01,Delhi,Job-Related Fraud,55,1078608.34,Synthetic Sample
+2023-03-01,Delhi,Job-Related Fraud,54,1286622.08,Synthetic Sample
+2023-04-01,Delhi,Job-Related Fraud,57,818645.66,Synthetic Sample
+2023-05-01,Delhi,Job-Related Fraud,48,620837.21,Synthetic Sample
+2023-06-01,Delhi,Job-Related Fraud,57,1064878.34,Synthetic Sample
+2023-07-01,Delhi,Job-Related Fraud,40,1244863.41,Synthetic Sample
+2023-08-01,Delhi,Job-Related Fraud,41,618578.36,Synthetic Sample
+2023-09-01,Delhi,Job-Related Fraud,53,2671266.61,Synthetic Sample
+2023-10-01,Delhi,Job-Related Fraud,50,983998.98,Synthetic Sample
+2023-11-01,Delhi,Job-Related Fraud,57,2030808.84,Synthetic Sample
+2023-12-01,Delhi,Job-Related Fraud,59,1222479.38,Synthetic Sample
+2024-01-01,Delhi,Job-Related Fraud,58,2503693.15,Synthetic Sample
+2024-02-01,Delhi,Job-Related Fraud,56,2967181.3,Synthetic Sample
+2024-03-01,Delhi,Job-Related Fraud,53,1320319.69,Synthetic Sample
+2024-04-01,Delhi,Job-Related Fraud,83,2279649.0,Synthetic Sample
+2024-05-01,Delhi,Job-Related Fraud,54,754726.66,Synthetic Sample
+2024-06-01,Delhi,Job-Related Fraud,75,3194295.15,Synthetic Sample
+2024-07-01,Delhi,Job-Related Fraud,62,1914849.92,Synthetic Sample
+2024-08-01,Delhi,Job-Related Fraud,61,2333089.98,Synthetic Sample
+2024-09-01,Delhi,Job-Related Fraud,61,2857993.21,Synthetic Sample
+2024-10-01,Delhi,Job-Related Fraud,65,1067319.56,Synthetic Sample
+2024-11-01,Delhi,Job-Related Fraud,59,2238840.91,Synthetic Sample
+2024-12-01,Delhi,Job-Related Fraud,52,719145.86,Synthetic Sample
+2023-01-01,Tamil Nadu,Online Financial Fraud,72,2272353.07,Synthetic Sample
+2023-02-01,Tamil Nadu,Online Financial Fraud,87,1704911.18,Synthetic Sample
+2023-03-01,Tamil Nadu,Online Financial Fraud,75,3885339.51,Synthetic Sample
+2023-04-01,Tamil Nadu,Online Financial Fraud,97,5041248.63,Synthetic Sample
+2023-05-01,Tamil Nadu,Online Financial Fraud,84,4348964.45,Synthetic Sample
+2023-06-01,Tamil Nadu,Online Financial Fraud,70,876276.11,Synthetic Sample
+2023-07-01,Tamil Nadu,Online Financial Fraud,80,4297493.41,Synthetic Sample
+2023-08-01,Tamil Nadu,Online Financial Fraud,81,4352983.49,Synthetic Sample
+2023-09-01,Tamil Nadu,Online Financial Fraud,82,1259578.55,Synthetic Sample
+2023-10-01,Tamil Nadu,Online Financial Fraud,52,1996519.98,Synthetic Sample
+2023-11-01,Tamil Nadu,Online Financial Fraud,54,1616862.88,Synthetic Sample
+2023-12-01,Tamil Nadu,Online Financial Fraud,104,1934808.77,Synthetic Sample
+2024-01-01,Tamil Nadu,Online Financial Fraud,83,1263736.77,Synthetic Sample
+2024-02-01,Tamil Nadu,Online Financial Fraud,120,5820728.66,Synthetic Sample
+2024-03-01,Tamil Nadu,Online Financial Fraud,125,4240338.22,Synthetic Sample
+2024-04-01,Tamil Nadu,Online Financial Fraud,95,5100238.31,Synthetic Sample
+2024-05-01,Tamil Nadu,Online Financial Fraud,95,2647318.24,Synthetic Sample
+2024-06-01,Tamil Nadu,Online Financial Fraud,113,2422937.24,Synthetic Sample
+2024-07-01,Tamil Nadu,Online Financial Fraud,94,4937861.47,Synthetic Sample
+2024-08-01,Tamil Nadu,Online Financial Fraud,111,2359358.41,Synthetic Sample
+2024-09-01,Tamil Nadu,Online Financial Fraud,115,3250201.59,Synthetic Sample
+2024-10-01,Tamil Nadu,Online Financial Fraud,86,1925805.11,Synthetic Sample
+2024-11-01,Tamil Nadu,Online Financial Fraud,96,4977295.77,Synthetic Sample
+2024-12-01,Tamil Nadu,Online Financial Fraud,116,4848317.83,Synthetic Sample
+2023-01-01,Tamil Nadu,UPI Fraud,57,1053116.4,Synthetic Sample
+2023-02-01,Tamil Nadu,UPI Fraud,65,2664375.56,Synthetic Sample
+2023-03-01,Tamil Nadu,UPI Fraud,76,1144826.95,Synthetic Sample
+2023-04-01,Tamil Nadu,UPI Fraud,107,4752098.9,Synthetic Sample
+2023-05-01,Tamil Nadu,UPI Fraud,87,2297410.37,Synthetic Sample
+2023-06-01,Tamil Nadu,UPI Fraud,75,2577231.92,Synthetic Sample
+2023-07-01,Tamil Nadu,UPI Fraud,69,2152437.62,Synthetic Sample
+2023-08-01,Tamil Nadu,UPI Fraud,66,2638955.05,Synthetic Sample
+2023-09-01,Tamil Nadu,UPI Fraud,71,3554188.89,Synthetic Sample
+2023-10-01,Tamil Nadu,UPI Fraud,74,1338695.2,Synthetic Sample
+2023-11-01,Tamil Nadu,UPI Fraud,83,3449808.61,Synthetic Sample
+2023-12-01,Tamil Nadu,UPI Fraud,98,2383706.13,Synthetic Sample
+2024-01-01,Tamil Nadu,UPI Fraud,99,3065666.62,Synthetic Sample
+2024-02-01,Tamil Nadu,UPI Fraud,117,4029560.34,Synthetic Sample
+2024-03-01,Tamil Nadu,UPI Fraud,106,1418054.68,Synthetic Sample
+2024-04-01,Tamil Nadu,UPI Fraud,133,3733293.26,Synthetic Sample
+2024-05-01,Tamil Nadu,UPI Fraud,118,1967376.21,Synthetic Sample
+2024-06-01,Tamil Nadu,UPI Fraud,106,2403725.18,Synthetic Sample
+2024-07-01,Tamil Nadu,UPI Fraud,105,3039234.96,Synthetic Sample
+2024-08-01,Tamil Nadu,UPI Fraud,90,2542231.68,Synthetic Sample
+2024-09-01,Tamil Nadu,UPI Fraud,93,3489468.85,Synthetic Sample
+2024-10-01,Tamil Nadu,UPI Fraud,96,3278470.58,Synthetic Sample
+2024-11-01,Tamil Nadu,UPI Fraud,96,2891044.37,Synthetic Sample
+2024-12-01,Tamil Nadu,UPI Fraud,96,4383483.29,Synthetic Sample
+2023-01-01,Tamil Nadu,Phishing,82,1062519.86,Synthetic Sample
+2023-02-01,Tamil Nadu,Phishing,92,4125767.13,Synthetic Sample
+2023-03-01,Tamil Nadu,Phishing,90,4127840.11,Synthetic Sample
+2023-04-01,Tamil Nadu,Phishing,85,4416089.42,Synthetic Sample
+2023-05-01,Tamil Nadu,Phishing,107,1478834.47,Synthetic Sample
+2023-06-01,Tamil Nadu,Phishing,75,2664035.61,Synthetic Sample
+2023-07-01,Tamil Nadu,Phishing,81,2143283.55,Synthetic Sample
+2023-08-01,Tamil Nadu,Phishing,87,1104718.14,Synthetic Sample
+2023-09-01,Tamil Nadu,Phishing,67,3231687.97,Synthetic Sample
+2023-10-01,Tamil Nadu,Phishing,86,2806294.86,Synthetic Sample
+2023-11-01,Tamil Nadu,Phishing,104,3371649.21,Synthetic Sample
+2023-12-01,Tamil Nadu,Phishing,93,4896720.87,Synthetic Sample
+2024-01-01,Tamil Nadu,Phishing,102,3434824.29,Synthetic Sample
+2024-02-01,Tamil Nadu,Phishing,98,2961282.68,Synthetic Sample
+2024-03-01,Tamil Nadu,Phishing,116,3898036.01,Synthetic Sample
+2024-04-01,Tamil Nadu,Phishing,100,2312993.24,Synthetic Sample
+2024-05-01,Tamil Nadu,Phishing,107,5238701.17,Synthetic Sample
+2024-06-01,Tamil Nadu,Phishing,85,2041526.35,Synthetic Sample
+2024-07-01,Tamil Nadu,Phishing,68,1956036.81,Synthetic Sample
+2024-08-01,Tamil Nadu,Phishing,91,4913150.41,Synthetic Sample
+2024-09-01,Tamil Nadu,Phishing,90,2246420.46,Synthetic Sample
+2024-10-01,Tamil Nadu,Phishing,95,2740657.04,Synthetic Sample
+2024-11-01,Tamil Nadu,Phishing,115,4742772.76,Synthetic Sample
+2024-12-01,Tamil Nadu,Phishing,128,5250169.39,Synthetic Sample
+2023-01-01,Tamil Nadu,Identity Theft,40,1090974.67,Synthetic Sample
+2023-02-01,Tamil Nadu,Identity Theft,44,1884094.31,Synthetic Sample
+2023-03-01,Tamil Nadu,Identity Theft,39,1073898.25,Synthetic Sample
+2023-04-01,Tamil Nadu,Identity Theft,38,1390567.32,Synthetic Sample
+2023-05-01,Tamil Nadu,Identity Theft,45,2281676.62,Synthetic Sample
+2023-06-01,Tamil Nadu,Identity Theft,35,478663.96,Synthetic Sample
+2023-07-01,Tamil Nadu,Identity Theft,34,589197.44,Synthetic Sample
+2023-08-01,Tamil Nadu,Identity Theft,51,2250414.14,Synthetic Sample
+2023-09-01,Tamil Nadu,Identity Theft,39,1821245.46,Synthetic Sample
+2023-10-01,Tamil Nadu,Identity Theft,38,1447073.45,Synthetic Sample
+2023-11-01,Tamil Nadu,Identity Theft,40,1707368.97,Synthetic Sample
+2023-12-01,Tamil Nadu,Identity Theft,38,1014073.52,Synthetic Sample
+2024-01-01,Tamil Nadu,Identity Theft,52,1784857.94,Synthetic Sample
+2024-02-01,Tamil Nadu,Identity Theft,51,1002162.09,Synthetic Sample
+2024-03-01,Tamil Nadu,Identity Theft,61,769049.18,Synthetic Sample
+2024-04-01,Tamil Nadu,Identity Theft,59,1379224.94,Synthetic Sample
+2024-05-01,Tamil Nadu,Identity Theft,52,866045.75,Synthetic Sample
+2024-06-01,Tamil Nadu,Identity Theft,40,951118.61,Synthetic Sample
+2024-07-01,Tamil Nadu,Identity Theft,50,1014824.73,Synthetic Sample
+2024-08-01,Tamil Nadu,Identity Theft,48,1370986.21,Synthetic Sample
+2024-09-01,Tamil Nadu,Identity Theft,36,939626.17,Synthetic Sample
+2024-10-01,Tamil Nadu,Identity Theft,52,680358.26,Synthetic Sample
+2024-11-01,Tamil Nadu,Identity Theft,46,2048652.57,Synthetic Sample
+2024-12-01,Tamil Nadu,Identity Theft,64,3323304.03,Synthetic Sample
+2023-01-01,Tamil Nadu,Ransomware,38,1325000.18,Synthetic Sample
+2023-02-01,Tamil Nadu,Ransomware,38,1720617.04,Synthetic Sample
+2023-03-01,Tamil Nadu,Ransomware,44,2125363.3,Synthetic Sample
+2023-04-01,Tamil Nadu,Ransomware,44,1349788.78,Synthetic Sample
+2023-05-01,Tamil Nadu,Ransomware,43,2007031.25,Synthetic Sample
+2023-06-01,Tamil Nadu,Ransomware,45,2338083.74,Synthetic Sample
+2023-07-01,Tamil Nadu,Ransomware,31,1697360.82,Synthetic Sample
+2023-08-01,Tamil Nadu,Ransomware,40,640425.96,Synthetic Sample
+2023-09-01,Tamil Nadu,Ransomware,35,471440.01,Synthetic Sample
+2023-10-01,Tamil Nadu,Ransomware,39,1808296.84,Synthetic Sample
+2023-11-01,Tamil Nadu,Ransomware,50,2442249.84,Synthetic Sample
+2023-12-01,Tamil Nadu,Ransomware,42,1002318.46,Synthetic Sample
+2024-01-01,Tamil Nadu,Ransomware,53,732761.67,Synthetic Sample
+2024-02-01,Tamil Nadu,Ransomware,59,1380846.54,Synthetic Sample
+2024-03-01,Tamil Nadu,Ransomware,58,1756205.96,Synthetic Sample
+2024-04-01,Tamil Nadu,Ransomware,56,1322981.06,Synthetic Sample
+2024-05-01,Tamil Nadu,Ransomware,55,1667421.33,Synthetic Sample
+2024-06-01,Tamil Nadu,Ransomware,55,1848441.0,Synthetic Sample
+2024-07-01,Tamil Nadu,Ransomware,45,1038015.43,Synthetic Sample
+2024-08-01,Tamil Nadu,Ransomware,48,889318.78,Synthetic Sample
+2024-09-01,Tamil Nadu,Ransomware,61,2216067.75,Synthetic Sample
+2024-10-01,Tamil Nadu,Ransomware,52,2466268.04,Synthetic Sample
+2024-11-01,Tamil Nadu,Ransomware,54,2899809.61,Synthetic Sample
+2024-12-01,Tamil Nadu,Ransomware,55,2948357.51,Synthetic Sample
+2023-01-01,Tamil Nadu,Social Media Fraud,35,633866.41,Synthetic Sample
+2023-02-01,Tamil Nadu,Social Media Fraud,42,810981.21,Synthetic Sample
+2023-03-01,Tamil Nadu,Social Media Fraud,44,1633234.79,Synthetic Sample
+2023-04-01,Tamil Nadu,Social Media Fraud,43,2234828.5,Synthetic Sample
+2023-05-01,Tamil Nadu,Social Media Fraud,56,2029780.67,Synthetic Sample
+2023-06-01,Tamil Nadu,Social Media Fraud,37,537628.02,Synthetic Sample
+2023-07-01,Tamil Nadu,Social Media Fraud,35,1647931.33,Synthetic Sample
+2023-08-01,Tamil Nadu,Social Media Fraud,37,1258978.57,Synthetic Sample
+2023-09-01,Tamil Nadu,Social Media Fraud,38,1539218.55,Synthetic Sample
+2023-10-01,Tamil Nadu,Social Media Fraud,36,1882555.61,Synthetic Sample
+2023-11-01,Tamil Nadu,Social Media Fraud,44,879863.6,Synthetic Sample
+2023-12-01,Tamil Nadu,Social Media Fraud,48,1788878.59,Synthetic Sample
+2024-01-01,Tamil Nadu,Social Media Fraud,54,1675847.27,Synthetic Sample
+2024-02-01,Tamil Nadu,Social Media Fraud,50,823925.71,Synthetic Sample
+2024-03-01,Tamil Nadu,Social Media Fraud,64,2095498.76,Synthetic Sample
+2024-04-01,Tamil Nadu,Social Media Fraud,59,930645.55,Synthetic Sample
+2024-05-01,Tamil Nadu,Social Media Fraud,72,3742141.25,Synthetic Sample
+2024-06-01,Tamil Nadu,Social Media Fraud,47,1200043.96,Synthetic Sample
+2024-07-01,Tamil Nadu,Social Media Fraud,45,1415491.2,Synthetic Sample
+2024-08-01,Tamil Nadu,Social Media Fraud,46,927909.44,Synthetic Sample
+2024-09-01,Tamil Nadu,Social Media Fraud,50,1144611.34,Synthetic Sample
+2024-10-01,Tamil Nadu,Social Media Fraud,53,789047.79,Synthetic Sample
+2024-11-01,Tamil Nadu,Social Media Fraud,57,2286293.39,Synthetic Sample
+2024-12-01,Tamil Nadu,Social Media Fraud,72,2893302.28,Synthetic Sample
+2023-01-01,Tamil Nadu,Investment Scams,30,1585308.28,Synthetic Sample
+2023-02-01,Tamil Nadu,Investment Scams,33,1639423.2,Synthetic Sample
+2023-03-01,Tamil Nadu,Investment Scams,42,1082210.71,Synthetic Sample
+2023-04-01,Tamil Nadu,Investment Scams,54,1895314.89,Synthetic Sample
+2023-05-01,Tamil Nadu,Investment Scams,46,671927.61,Synthetic Sample
+2023-06-01,Tamil Nadu,Investment Scams,36,826042.34,Synthetic Sample
+2023-07-01,Tamil Nadu,Investment Scams,40,818770.41,Synthetic Sample
+2023-08-01,Tamil Nadu,Investment Scams,37,1441481.17,Synthetic Sample
+2023-09-01,Tamil Nadu,Investment Scams,37,993504.98,Synthetic Sample
+2023-10-01,Tamil Nadu,Investment Scams,37,1672030.12,Synthetic Sample
+2023-11-01,Tamil Nadu,Investment Scams,43,1602323.54,Synthetic Sample
+2023-12-01,Tamil Nadu,Investment Scams,52,1791147.54,Synthetic Sample
+2024-01-01,Tamil Nadu,Investment Scams,47,2168012.37,Synthetic Sample
+2024-02-01,Tamil Nadu,Investment Scams,57,1735721.33,Synthetic Sample
+2024-03-01,Tamil Nadu,Investment Scams,60,3265716.73,Synthetic Sample
+2024-04-01,Tamil Nadu,Investment Scams,64,1023345.57,Synthetic Sample
+2024-05-01,Tamil Nadu,Investment Scams,48,837227.67,Synthetic Sample
+2024-06-01,Tamil Nadu,Investment Scams,52,1759165.77,Synthetic Sample
+2024-07-01,Tamil Nadu,Investment Scams,46,2271597.69,Synthetic Sample
+2024-08-01,Tamil Nadu,Investment Scams,49,1878409.67,Synthetic Sample
+2024-09-01,Tamil Nadu,Investment Scams,49,2363052.69,Synthetic Sample
+2024-10-01,Tamil Nadu,Investment Scams,43,583359.43,Synthetic Sample
+2024-11-01,Tamil Nadu,Investment Scams,54,1150177.34,Synthetic Sample
+2024-12-01,Tamil Nadu,Investment Scams,72,2871439.23,Synthetic Sample
+2023-01-01,Tamil Nadu,Job-Related Fraud,41,823627.75,Synthetic Sample
+2023-02-01,Tamil Nadu,Job-Related Fraud,35,1479185.43,Synthetic Sample
+2023-03-01,Tamil Nadu,Job-Related Fraud,38,608914.53,Synthetic Sample
+2023-04-01,Tamil Nadu,Job-Related Fraud,43,1929024.94,Synthetic Sample
+2023-05-01,Tamil Nadu,Job-Related Fraud,38,933637.06,Synthetic Sample
+2023-06-01,Tamil Nadu,Job-Related Fraud,47,1995240.85,Synthetic Sample
+2023-07-01,Tamil Nadu,Job-Related Fraud,33,832524.82,Synthetic Sample
+2023-08-01,Tamil Nadu,Job-Related Fraud,41,561680.14,Synthetic Sample
+2023-09-01,Tamil Nadu,Job-Related Fraud,31,429552.58,Synthetic Sample
+2023-10-01,Tamil Nadu,Job-Related Fraud,40,1734731.55,Synthetic Sample
+2023-11-01,Tamil Nadu,Job-Related Fraud,37,1647596.35,Synthetic Sample
+2023-12-01,Tamil Nadu,Job-Related Fraud,50,1644997.29,Synthetic Sample
+2024-01-01,Tamil Nadu,Job-Related Fraud,56,1453741.95,Synthetic Sample
+2024-02-01,Tamil Nadu,Job-Related Fraud,55,1679672.01,Synthetic Sample
+2024-03-01,Tamil Nadu,Job-Related Fraud,62,3138388.13,Synthetic Sample
+2024-04-01,Tamil Nadu,Job-Related Fraud,39,600052.5,Synthetic Sample
+2024-05-01,Tamil Nadu,Job-Related Fraud,55,1087370.15,Synthetic Sample
+2024-06-01,Tamil Nadu,Job-Related Fraud,55,1339873.69,Synthetic Sample
+2024-07-01,Tamil Nadu,Job-Related Fraud,53,2377329.33,Synthetic Sample
+2024-08-01,Tamil Nadu,Job-Related Fraud,37,1906519.72,Synthetic Sample
+2024-09-01,Tamil Nadu,Job-Related Fraud,50,744002.73,Synthetic Sample
+2024-10-01,Tamil Nadu,Job-Related Fraud,54,834403.94,Synthetic Sample
+2024-11-01,Tamil Nadu,Job-Related Fraud,54,2937561.06,Synthetic Sample
+2024-12-01,Tamil Nadu,Job-Related Fraud,49,1005434.08,Synthetic Sample
