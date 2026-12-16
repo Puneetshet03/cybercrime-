@@ -36,9 +36,9 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.cors_origins,
     allow_origin_regex=(
-        r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$"
+        r"^https://[a-zA-Z0-9-]+\.netlify\.app$|^https?://(localhost|127\.0\.0\.1)(:\d+)?$"
         if settings.environment.lower() == "development"
-        else None
+        else r"^https://[a-zA-Z0-9-]+\.netlify\.app$"
     ),
     allow_credentials=True,
     allow_methods=["*"],

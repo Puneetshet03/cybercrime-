@@ -15,7 +15,7 @@ import {
     Zap,
 } from 'lucide-react';
 import { CategoryChart, StateChart, TrendChart } from '../components/Charts';
-import { apiService } from '../services/api';
+import { apiBaseUrl, apiService } from '../services/api';
 import type { DashboardResponse } from '../types';
 
 const demo: DashboardResponse = {
@@ -172,7 +172,7 @@ export default function Dashboard() {
                     <AlertTriangle size={17} />
                     <div>
                         <b>SAMPLE DATA SHOWN</b>
-                        <span>Backend is offline — showing sample numbers for preview. {error}</span>
+                        <span>Backend at {apiBaseUrl} is unreachable or waking up — showing sample numbers for preview. {error}</span>
                     </div>
                 </div>
             )}

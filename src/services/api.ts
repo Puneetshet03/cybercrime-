@@ -6,9 +6,13 @@ import type {
   RiskLevel,
 } from '../types';
 
+export const apiBaseUrl = (
+  import.meta.env.VITE_API_BASE_URL || 'https://cybercrime-6dk3.onrender.com'
+).replace(/\/+$/, '');
+
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:8000',
-  timeout: 20000,
+  baseURL: apiBaseUrl,
+  timeout: 60000,
 });
 
 function formatApiErrorDetail(raw: unknown): string {
